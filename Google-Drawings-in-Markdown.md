@@ -7,7 +7,7 @@ You can embed a Google drawing by referencing it as a Markdown image.
 
 ## Creating image markup for drawings
 
-Replace `edit` at the end of the URL with `export/png` and use it as the path to your image.
+Replace `edit` at the end of the drawing URL with `export/png` and use it as the path to your image.
 
 For example, if the drawing URL is `https://docs.google.com/a/google.com/drawings/d/12345/edit`, use this Markdown image syntax:
 
@@ -20,7 +20,7 @@ Here's a test drawing, shared publicly and included by reference:
 
 ## Using an image as a link to the drawing
 
-You can use the drawing markup as the link title to make the image itself a link to the drawing:
+You can also use the drawing markup as the link title to make the image itself a link to the drawing:
 
 ```
 [![image alt text]
