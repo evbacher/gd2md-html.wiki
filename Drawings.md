@@ -1,3 +1,4 @@
+
 # Embedding a Google drawing by reference
 
 You can embed a Google drawing as a Markdown image.
