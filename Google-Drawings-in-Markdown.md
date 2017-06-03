@@ -21,10 +21,21 @@ Here's a test drawing, shared publicly and included by reference:
 
 ## Using an image as a link to the drawing
 
-You can also use the drawing markup as the link title to make the image itself a link to the drawing:
+You can also use the drawing markup as the link title to make the image itself a link to the drawing.
+For example, in Markdown:
 
 ```
 [![image alt text]
 (https://docs.google.com/drawings/d/12345/export/png)]
 (https://docs.google.com/drawings/d/12345/edit "Click to view/edit diagram")
 ```
+
+In HTML:
+
+```
+<a  href="https://docs.google.com/drawings/d/12345/edit" title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/12345/export/png" alt="image alt text"/></a>
+```
+
+
+
