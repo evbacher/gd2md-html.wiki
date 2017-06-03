@@ -2,4 +2,3 @@
 
 Welcome to the gd2md-html docs!
 
-
