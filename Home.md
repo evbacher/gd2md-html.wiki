@@ -1,4 +1,4 @@
-# gd2md-html wiki
+# gd2md-html docs
 
-Welcome to the gd2md-html wiki!
+Welcome to the gd2md-html docs!
 
