@@ -3,7 +3,8 @@
 
 You can embed a Google drawing by referencing it as a Markdown image.
 
-**WARNING**: Set the sharing permissions on the drawing to allow readers to view the drawing; otherwise, your readers will just see a broken image.
+**Warning**:
+Set the sharing permissions on the drawing to allow readers to view the drawing; otherwise, your readers will just see a broken image.
 
 ## Creating image markup for drawings
 
