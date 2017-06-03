@@ -1,7 +1,13 @@
+**Contents:**
+* [Embedding a Google drawing](#embedding-a-google-drawing)
+  * [Creating image markup for drawings](#creating-image-markup-for-drawings)
+  * [Using an image as a link to the drawing](#using-an-image-as-a-link-to-the-drawing)
+
+---
 
 # Embedding a Google drawing
 
-You can embed a Google drawing by referencing it as a Markdown image.
+You can embed a Google drawing by referencing it as an image.
 
 **Warning**:
 Set the sharing permissions on the drawing to allow readers to view the drawing; otherwise, your readers will just see a broken image.
