@@ -33,8 +33,10 @@ For example, in Markdown:
 In HTML:
 
 ```
-<a  href="https://docs.google.com/drawings/d/12345/edit" title="Click to view/edit diagram">
-<img src="https://docs.google.com/drawings/d/12345/export/png" alt="image alt text"/></a>
+<a  href="https://docs.google.com/drawings/d/12345/edit"
+title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/12345/export/png"
+alt="image alt text"/></a>
 ```
 
 
