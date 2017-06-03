@@ -12,6 +12,6 @@ For example, if the drawing URL is `https://docs.google.com/a/google.com/drawing
 ```
 ![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
 ```
-Here's a test drawing, included by reference:
+Here's a test drawing, shared publicly and included by reference:
 
 ![drawing](https://docs.google.com/a/google.com/drawings/d/1v7N_UijbB-itg58P-zRG7gWOQJpWDkHCMn6KwEU-S88/export/png)
