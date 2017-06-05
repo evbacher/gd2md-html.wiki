@@ -307,7 +307,7 @@ A plain image:
 <p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/gd2md-html: ed.bacher0.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
-![alt_text](images/gd2md-html: ed.bacher0.jpg)
+![alt_text](images/gd2md-html-ed.bacher0.jpg)
 
 
 Note that the image link will be broken until you store the image file on your server (you can use the option to store a zip file of images to your My Drive, then copy the image file(s) to your server) and adjust the path and width if necessary.
@@ -319,7 +319,7 @@ Here's an example where we've stored the image after converting the doc:
 <p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/gd2md-html: ed.bacher1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
-![alt_text](images/gd2md-html: ed.bacher1.jpg "image_tooltip")
+![alt_text](images/gd2md-html-ed.bacher1.jpg "image_tooltip")
 
 
 Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup (if your Markdown engine supports such syntax). For HTML, just add a `width="75%"` attribute to the `img` tag.
