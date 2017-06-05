@@ -1,4 +1,4 @@
-<!----- Conversion time: 3.066 seconds.
+<!----- Conversion time: 5.095 seconds.
 
 
 Using this Markdown file:
@@ -11,8 +11,8 @@ Using this Markdown file:
 Conversion notes:
 
 * gd2md-html version 1.0β
-* Sat Jun 03 2017 16:42:56 GMT-0700 (PDT)
-* Source doc: xxx
+* Sun Jun 04 2017 20:57:45 GMT-0700 (PDT)
+* Source doc: https://docs.google.com/open?id=1Zn4Cdp_OZ-qEbETwkG8reJY40TsZ_lDbLQL5lNKtw28
 
 ERROR:
 undefined internal link to this URL: "#heading=h.syco34spl29h".link text: Code Blocks with lang specification
@@ -46,7 +46,7 @@ You have some equations: look for ">>>>  GDC alert:  equation..." in output.
 
 # gd2md-html sample/demo doc
 
-This page demonstrates the features of g2md-html conversion from a Google Doc to a simple Markdown or HTML file.
+This page demonstrates the features of gd2md-html conversion from a Google Doc to a simple Markdown or HTML file. Note that not all Markdown renderers support all Markdown features.
 
 **Note**: If you find any bugs, please file them at xxx. Thanks for helping to make gd2md-html better!
 
@@ -288,8 +288,8 @@ Some regular URL links:
 
 
 
-*   http://www.google.com/
-*   https://fivethirtyeight.com/
+*   [http://www.google.com/](http://www.google.com/)
+*   [https://fivethirtyeight.com/](https://fivethirtyeight.com/)
 
 Some links with titles:
 
@@ -304,10 +304,10 @@ A plain image:
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/html_sample0.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/gd2md-html: ed.bacher0.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
-![alt_text](images/html_sample0.jpg "image_tooltip")
+![alt_text](images/gd2md-html: ed.bacher0.jpg "image_tooltip")
 
 
 Note that the image link will be broken until you store the image file on your server (you can use the option to store a zip file of images to your My Drive, then copy the image file(s) to your server) and adjust the path and width if necessary.
@@ -316,13 +316,13 @@ Here's an example where we've stored the image after converting the doc:
 
 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/html_sample1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline image link here (to images/gd2md-html: ed.bacher1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
-![alt_text](images/html_sample1.jpg "image_tooltip")
+![alt_text](images/gd2md-html: ed.bacher1.jpg "image_tooltip")
 
 
-Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup. For HTML, just add a `width="75%"` attribute to the `img` tag.
+Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup (if your Markdown engine supports such syntax). For HTML, just add a `width="75%"` attribute to the `img` tag.
 
 ## Drawings
 
@@ -330,7 +330,7 @@ Google Docs does not (yet) provide an API for accessing the data in a Google Dra
 
 
 
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
+<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-in-Markdown"</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
 ![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
@@ -341,7 +341,7 @@ Here's an example where we've referred to a drawing by reference (after converti
 
 
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
+<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-in-Markdown"</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>> </span></p>
 
 
 ![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
