@@ -36,7 +36,7 @@ For example, in Markdown:
 (https://docs.google.com/drawings/d/12345/edit "Click to view/edit diagram")
 ```
 
-In HTML:
+If the Markdown doesn't work, use HTML:
 
 ```
 <a  href="https://docs.google.com/drawings/d/12345/edit"
@@ -49,5 +49,8 @@ alt="image alt text"/></a>
 title="Click to view/edit diagram">
 <img src="https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png"
 alt="image alt text"/></a>
+
+[![image alt text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit "Click to view/edit diagram")
+
 
 
