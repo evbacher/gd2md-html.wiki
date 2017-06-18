@@ -41,7 +41,7 @@ Here's a rendered example (a drawing that contains just an image). Hover over th
 text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit 
 "Click to view/edit diagram")
 
-If the Markdown doesn't work, use HTML:
+If the Markdown doesn't work (the Markdown markup is very sensitive to whitespace, including where you put newlines), use HTML:
 
 ```
 <a  href="https://docs.google.com/drawings/d/12345/edit"
