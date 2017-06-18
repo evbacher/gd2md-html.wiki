@@ -45,5 +45,10 @@ title="Click to view/edit diagram">
 alt="image alt text"/></a>
 ```
 
+### Image in drawing example
 
+Here's an example that uses a Google Drawing to host an image (pasted into the drawing):
 
+[![pickup truck]
+(https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)]
+(https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit "Click to view/edit diagram")
