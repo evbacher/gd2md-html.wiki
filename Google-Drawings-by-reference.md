@@ -52,3 +52,6 @@ Here's an example that uses a Google Drawing to host an image (pasted into the d
 [![pickup truck]
 (https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)]
 (https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit "Click to view/edit diagram")
+
+![drawing](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
+
