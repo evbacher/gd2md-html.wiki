@@ -31,10 +31,16 @@ You can also use the drawing markup as the link title to make the image itself a
 For example, in Markdown:
 
 ```
-[![image alt text]
-(https://docs.google.com/drawings/d/12345/export/png)]
-(https://docs.google.com/drawings/d/12345/edit "Click to view/edit diagram")
+[![image alt
+text]
+(https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.com/drawings/d/12345/edit 
+"Click to view/edit diagram")
 ```
+Here's a rendered example (a drawing that contains just an image):
+
+[![image alt
+text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit 
+"Click to view/edit diagram")
 
 If the Markdown doesn't work, use HTML:
 
@@ -44,13 +50,3 @@ title="Click to view/edit diagram">
 <img src="https://docs.google.com/drawings/d/12345/export/png"
 alt="image alt text"/></a>
 ```
-
-<a  href="https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit"
-title="Click to view/edit diagram">
-<img src="https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png"
-alt="image alt text"/></a>
-
-[![image alt text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit "Click to view/edit diagram")
-
-
-
