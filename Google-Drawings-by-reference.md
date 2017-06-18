@@ -32,14 +32,13 @@ For example, in Markdown:
 
 ```
 [![image alt
-text]
-(https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.com/drawings/d/12345/edit 
+text](https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.com/drawings/d/12345/edit 
 "Click to view/edit diagram")
 ```
 Here's a rendered example (a drawing that contains just an image). Hover over the image to view the title and click to view the drawing:
 
 [![image alt
-text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit 
+text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)(https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit 
 "Click to view/edit diagram")
 
 If the Markdown doesn't work, use HTML:
