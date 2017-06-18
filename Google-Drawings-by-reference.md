@@ -19,11 +19,11 @@ Replace `edit` at the end of the drawing URL with `export/png` and use it as the
 For example, if the drawing URL is `https://docs.google.com/a/google.com/drawings/d/12345/edit`, use this Markdown image syntax:
 
 ```
-![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
+![drawing](https://docs.google.com/drawings/d/12345/export/png)
 ```
 Here's a test drawing, shared publicly and included by reference:
 
-![drawing](https://docs.google.com/a/google.com/drawings/d/1v7N_UijbB-itg58P-zRG7gWOQJpWDkHCMn6KwEU-S88/export/png)
+![drawing](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
 
 ## Using an image as a link to the drawing
 
@@ -45,13 +45,9 @@ title="Click to view/edit diagram">
 alt="image alt text"/></a>
 ```
 
-### Image in drawing example
+<a  href="https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit"
+title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png"
+alt="image alt text"/></a>
 
-Here's an example that uses a Google Drawing to host an image (pasted into the drawing):
-
-[![pickup truck]
-(https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)]
-(https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/edit "Click to view/edit diagram")
-
-![drawing](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
 
