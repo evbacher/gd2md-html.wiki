@@ -107,28 +107,27 @@ You can have a code block within a list item, as long as you indent the code  (i
         ```
 
 
-### Definition lists
+### Definition lists {#definition-lists}
 
-Because Google Docs does not have a definition list element, gd2md-html uses a simple syntax based on the kramdown syntax for definition lists:
+Because Google Docs does not have a definition list element, gd2md-html uses a simple but explicit syntax that is similar to the kramdown syntax for definition lists:
 
 
 ```none
-term on a line by itself with no terminal punctuation
-: Definition preceded by a colon.
+?term on a line by itself (starting with a question mark)
+:Definition preceded by a colon.
 ```
 
 
-Warning: If you have any plain paragraphs that have no terminal punctuation, gd2md-html will flag them as malformed definition lists.
 
-### Definition list examples
+### Definition list examples {#definition-list-examples}
 
 
 ```none
-term
+? term
 : Definition here.
 
-term1
-term2
+?term1
+?term2
 : First paragraph of definition.
 : Second paragraph of definition.
 ```
@@ -146,10 +145,22 @@ term2
 :  First paragraph of definition.
 :  Second paragraph of definition.
 
+A term that has some ***crazy formatting*** and `characters` (not recommended)//.
+:  Definition of crazy term.
 
 
 
 
+
+But a definition term cannot be empty:
+
+?
+
+
+<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: Definition &darr;&darr; outside of definition list. Missing preceding term(s)? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+
+: Empty term above causes an error here.
 ## Code blocks
 
 A code block (note that by default, gd2md-html does *not* add language descriptors to code blocks, but see 
