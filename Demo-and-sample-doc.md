@@ -107,7 +107,7 @@ You can have a code block within a list item, as long as you indent the code  (i
         ```
 
 
-### Definition lists {#definition-lists}
+### Definition lists
 
 Because Google Docs does not have a definition list element, gd2md-html uses a simple but explicit syntax that is similar to the kramdown syntax for definition lists:
 
@@ -119,7 +119,7 @@ Because Google Docs does not have a definition list element, gd2md-html uses a s
 
 
 
-### Definition list examples {#definition-list-examples}
+### Definition list examples
 
 
 ```none
