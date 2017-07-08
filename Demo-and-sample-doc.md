@@ -47,7 +47,7 @@ This page demonstrates the features of gd2md-html conversion from a Google Doc t
 [TOC]
 
 
-**Note**: If you find any bugs, please file them at xxx. Thanks for helping to make gd2md-html better!
+**Note**: If you find any bugs, please file them at https://github.com/evbacher/gd2md-html/issues. Thanks for helping to make gd2md-html better!
 
 <h2 id="headings">Headings</h2>
 
