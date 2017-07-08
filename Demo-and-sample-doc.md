@@ -1,4 +1,4 @@
-<!----- Conversion time: 2.888 seconds.
+<!----- Conversion time: 2.979 seconds.
 
 
 Using this Markdown file:
@@ -10,9 +10,9 @@ Using this Markdown file:
 
 Conversion notes:
 
-* gd2md-html version 1.0β
-* Fri Jul 07 2017 21:38:39 GMT-0700 (PDT)
-* Source doc: https://docs.google.com/open?id=1Zn4Cdp_OZ-qEbETwkG8reJY40TsZ_lDbLQL5lNKtw28
+* gd2md-html version 1.1β dev
+* Sat Jul 08 2017 13:06:20 GMT-0700 (PDT)
+* Source doc: https://docs.google.com/open?id=1du9BlfaCzmV0ObwYWmIGbsAWP5xjS0z9E7O8cordb5A
 
 WARNING:
 Inline drawings not supported: look for ">>>>>  GDC alert:  inline drawings..." in output.
@@ -47,7 +47,7 @@ This page demonstrates the features of gd2md-html conversion from a Google Doc t
 [TOC]
 
 
-**Note**: If you find any bugs, please file them at https://github.com/evbacher/gd2md-html/issues. Thanks for helping to make gd2md-html better!
+**Note**: If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make gd2md-html better!
 
 <h2 id="headings">Headings</h2>
 
@@ -333,10 +333,10 @@ A plain image:
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html: evbacher0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/Copy-of-gd2md-html:_evbacher0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/gd2md-html/evbacher0.png "image_tooltip")
+![alt_text](images/Copy-of-gd2md-html:_evbacher0.png "image_tooltip")
 
 
 Note that the image link will be broken until you store the image file on your server and adjust the path and width if necessary.
@@ -345,10 +345,10 @@ Alternatively, you can use a Drawing to display an image. Here's an example wher
 
 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html: evbacher1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/Copy-of-gd2md-html:_evbacher1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/gd2md-html/evbacher1.jpg "image_tooltip")
+![alt_text](images/Copy-of-gd2md-html:_evbacher1.jpg "image_tooltip")
 
 
 Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup (if your Markdown engine supports such syntax). For HTML, just add a `width="75%"` attribute to the `img` tag.
@@ -431,6 +431,9 @@ Another paragraph with **some bold text**.
 1.  Another list item.
 
 <h2 id="bugs">Bugs</h2>
+
+
+
 
 *   Current open bugs: [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues) 
 *   New bug or feature request: [https://github.com/evbacher/gd2md-html/issues/new](https://github.com/evbacher/gd2md-html/issues/new). Thanks for helping to make gd2md-html better!
