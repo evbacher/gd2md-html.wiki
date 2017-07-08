@@ -433,7 +433,7 @@ Another paragraph with **some bold text**.
 <h2 id="bugs">Bugs</h2>
 
 
-See xxx for current open bugs. If you have a new bug or feature request, xxx. Thanks for helping to make gd2md-html better!
+See https://github.com/evbacher/gd2md-html/issues for current open bugs. If you have a new bug or feature request, https://github.com/evbacher/gd2md-html/issues/new. Thanks for helping to make gd2md-html better!
 
 
 <!-- Footnotes themselves at the bottom. -->
