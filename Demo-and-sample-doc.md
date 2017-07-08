@@ -92,7 +92,7 @@ And here is a bullet list:
 
 
 *   A list item without any punctuation
-*   A list item with an embedded command: `blaze build -c opt --copt=-mavx //learning/deepmind/dm_python`
+*   A list item with an embedded command: `ps aux | grep conky | grep -v grep | awk '{print $2}' | xargs kill`
 *   Some mixed-font code: <code>ls -l <strong><em>filename</em></strong></code>. Followed by some normal text.
 
 <h3 id="lists-with-code-blocks">Lists with code blocks</h3>
