@@ -1,4 +1,4 @@
-<!----- Conversion time: 3.339 seconds.
+<!----- Conversion time: 5.92 seconds.
 
 
 Using this Markdown file:
@@ -11,7 +11,7 @@ Using this Markdown file:
 Conversion notes:
 
 * gd2md-html version 1.1β dev
-* Sat Jul 08 2017 13:24:46 GMT-0700 (PDT)
+* Sat Jul 08 2017 13:42:04 GMT-0700 (PDT)
 * Source doc: https://docs.google.com/open?id=1Zn4Cdp_OZ-qEbETwkG8reJY40TsZ_lDbLQL5lNKtw28
 
 WARNING:
@@ -41,7 +41,9 @@ You have some equations: look for ">>>>>  GDC alert:  equation..." in output.
 <h1>gd2md-html sample/demo doc</h1>
 
 
-This page demonstrates the features of gd2md-html conversion from a Google Doc to a simple Markdown or HTML file. Note that not all Markdown renderers support all Markdown features.
+This page demonstrates the features of gd2md-html conversion from a Google Doc to a simple Markdown or HTML file. 
+
+**Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents ([TOC]), footnotes, or definition lists.
 
 
 [TOC]
