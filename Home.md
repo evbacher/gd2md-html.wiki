@@ -15,11 +15,11 @@ gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, reada
 **Note: This is version 1.0β**: there may be some bugs, particularly relating to peculiarities of different Markdown parsers. Please file bugs or feature requests at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
 
 **Contents:**
-* [Installing gd2md-html](#installing)
-* [Using g2dmd-html](#using)
-* [Features](#features)
-* [Sample conversions](#samples)
-* [Troubleshooting](#trouble)
+* [Installing gd2md-html](#installing-gd2md-html)
+* [Using g2dmd-html](#using-gd2md-html)
+* [Features](#gd2md-html-features)
+* [Sample conversions](#sample-doc-conversions)
+* [Troubleshooting](#troubleshooting)
 * [Permissions](#permissions)
 * [Bugs](#bugs)
 
