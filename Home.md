@@ -14,12 +14,20 @@ gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, reada
 
 This is version 1.0β: there may be some bugs, particularly relating to peculiarities of different Markdown parsers. Please file bugs or feature requests at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
 
-<h2>Installing gd2md-html</h2>
+**Contents:**
+* [Installing gd2md-html](#installing)
+* [Using g2dmd-html](#using)
+* [Features](#features)
+* [Troubleshooting](#trouble)
+* [Permissions](#permissions)
+* [Bugs](#bugs)
+
+<h2 id=installing>Installing gd2md-html</h2>
 
 
 Install gd2md-html from the [Google Docs add-on store](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
 
-<h2>Using gd2md-html</h2>
+<h2 id=using>Using gd2md-html</h2>
 
 
 You can use the gd2md-html add-on with any Doc for which you have edit permission. If you only have view permission, make a copy.
@@ -115,22 +123,24 @@ This applies to both constant-width-font paragraphs and single-cell tables.
 *   **Footnotes**: Footnotes convert to standard Markdown footnotes, and corresponding markup in HTML.
 *   **Right-to-left languages**: Embedded RTL text or RTL paragraphs display properly in the converted output.
 
-<h4>UI/reporting features</h4>
+<h3>UI/reporting features</h3>
 
 *   **Partial selections**: If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. This is useful for converting code samples or tables.
 *   **ERRORs, WARNINGs, ALERTs**: gd2md-html output includes information about conditions that will probably require your attention (both in a comment at the top of the output and in red in the rendered output). Please proofread and correct before publishing.
 
-<h2>Sample doc conversion</h2>
+<h2 id=sample>Sample doc conversion</h2>
 
 
 Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) were converted from Google Docs using gd2md-html.
 
-<h2>Troubleshooting</h2>
+**NOTE**: Edit and proofread converted docs and make necessary adjustments before publishing.
+
+<h2 id=trouble>Troubleshooting</h2>
 
 
 If you find trouble that's not noted here, please file a bug at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
 
-<h3 id=trouble>Conversion error</h3>
+<h3>Conversion error</h3>
 
 
 If a conversion fails completely, file a bug against the converter at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
@@ -190,12 +200,12 @@ First, check to see that you generated a TOC in your document. The conversion en
 
 If you generated a TOC and you are still getting internal link errors, the link in the original doc may be bad. Search through the output for the link URL (something like `#heading=h.vwl3eupkcsuz`). When you find it, go back to the doc and see if that link works in the doc itself. If not, regenerate that link.
 
-<h2>Permissions</h2>
+<h2 id=permissions>Permissions</h2>
 
 
 gd2md-html will ask for permission to access the current Doc (to convert it). It requires no other permissions.
 
-<h2>Bugs</h2>
+<h2 id=bugs>Bugs</h2>
 
 
 Go to [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues) to view open bugs or to file a new bug.
