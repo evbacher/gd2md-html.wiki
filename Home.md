@@ -1,4 +1,205 @@
-# gd2md-html docs
+<!----- Conversion time: 1.918 seconds.
 
-Welcome to the gd2md-html docs!
+Conversion notes:
 
+* gd2md-html version 1.0β
+* Mon Jul 10 2017 19:22:43 GMT-0700 (PDT)
+* Source doc: https://docs.google.com/open?id=1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ
+----->
+
+<h1>Using gd2md-html</h1>
+
+
+gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file.
+
+<h2>Installing gd2md-html</h2>
+
+
+Install gd2md-html from the [Google Docs add-on store](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
+
+<h2>Using gd2md-html</h2>
+
+
+You can use the gd2md-html add-on with any Doc for which you have edit permission. If you only have view permission, make a copy.
+
+
+
+1.  From the Google Docs **Add-ons** menu, select **gd2md-html > Convert**. The sidebar window opens.
+
+
+<!-- Add image or drawing reference and remove this comment.
+![alt_text](images/Using_gd2md0.png "image_tooltip")
+-->
+
+1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
+
+<h3>Options</h3>
+
+
+
+
+*   **Demote headings (H1 → H2, etc.)**: If you have used multiple Heading 1 headings in your Doc, choose this option to demote all heading levels to conform with g3doc standards (single H1 as title, H2 as top-level heading in the text body).
+*   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
+
+<h3>Using gd2md-html output</h3>
+
+
+To use the output, copy the entire text to the clipboard and paste it into either a Markdown or HTML file.
+
+If there are any errors or warnings during the conversion, they will appear in the conversion notes comment at the top of the text output.
+
+<h3>Images</h3>
+
+
+gd2md-html creates placeholder markup for images. You will need to move images to your server and change the path in the image tags to match the image location.
+
+<h3>Drawings</h3>
+
+
+The converter cannot handle inline Google Drawings, since Google Drawings does not (yet) have an API to get drawing data. However, you can copy embedded drawings to standalone Google Drawings and refer to them by reference in your Markdown or HTML documents (see [Google Drawings by reference](https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference) for details).
+
+<h2 id=features>gd2md-html features</h2>
+
+
+<h3>Text element conversion features</h3>
+
+
+Support for both Markdown and HTML conversion, unless noted.
+
+
+
+*   **Basic elements**: Paragraphs, lists, inline code, links.
+*   **Headings**: Heading levels convert directly, unless you choose the option to demote heading levels.
+*   **Intra-document links**: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC.
+*   **Mixed inline code**: gd2md-html may fall back to HTML to handle mixed code spans in normal text properly.
+*   **Definition lists**: gd2md-html supports simple definition lists. See the [sample doc](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) for details and examples:
+
+
+```
+Definition list syntax (in a Google Doc):
+
+?Term starts with a question mark.
+:Definition here (starts with a leading colon).
+```
+
+
+
+*   **Code blocks**: Constant-width-font paragraphs and single-cell tables convert to fenced code blocks (Markdown) or `<pre>` blocks (HTML).
+*   **Code block language specification**: You can optionally specify the language for a code block by specifying `lang: langspec` as the first line. For example this code block (in your Google Doc):
+
+
+```
+lang:java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World");
+    }
+}
+```
+
+
+renders as:
+
+
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World");
+    }
+}
+```
+
+
+This applies to both constant-width-font paragraphs and single-cell tables.
+
+
+
+*   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML.
+*   **Images**: gd2md-html creates image links. You will need to save images to your web server and adjust the image paths.
+*   **Footnotes**: Footnotes convert to standard Markdown footnotes, and corresponding markup in HTML.
+*   **Right-to-left languages**: Embedded RTL text or RTL paragraphs display properly in the converted output.
+
+<h4>UI/reporting features</h4>
+
+*   **Partial selections**: If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. This is useful for converting code samples or tables.
+*   **ERRORs, WARNINGs, ALERTs**: gd2md-html output includes information about conditions that will probably require your attention (both in a comment at the top of the output and in red in the rendered output). Please proofread and correct before publishing.
+
+<h2>Sample doc conversion</h2>
+
+
+Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) were converted from Google Docs using gd2md-html.
+
+<h2>Troubleshooting</h2>
+
+
+If you find trouble that's not noted here, please file a bug at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
+
+<h3 id=trouble>Conversion error</h3>
+
+
+If a conversion fails completely, file a bug against the converter at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
+
+**TIP**: You can do a crude sort of binary search to localize the problem by selecting the first half of the doc and converting. Change and/or reduce the selection until you find the offending portion of the document. You may be able to work around the problem, but please still file a bug! (And note the area of the problem if you localized it. Thanks!)
+
+<h3>Alerts</h3>
+
+
+**Problem**
+
+Red marks all over the page.
+
+gd2md-html alerts you to known issues, warnings, or errors that require your attention by inserting alert messages in the rendered output. For example, if you use a Google Docs equation, you'll get a message like this:
+
+**>>>> equation: use MathJax/LaTeX if your publishing platform supports it.**
+
+**Solution**
+
+Address the problem and remove the message from the Markdown/HTML file before publishing.
+
+<h3>Heading IDs not generated</h3>
+
+
+**Problem**
+
+gd2md-html does not generate heading IDs and intra-document links properly if you're using a Doc that has the new-style TOC (with page numbers). Currently, gd2md-html requires the old-style ("blue links") TOC to correctly generate heading IDs and intra-document links.
+
+**Solution**
+
+Delete your TOC and insert a new TOC (choose the "blue links" style).
+
+**Alternate solution** (in case the "blue links" style TOC is not available):
+
+Find an old Doc that has the old-style TOC.
+
+Cut and paste the entire TOC (not just the links -- you need to get the whole box) into your Doc, then regenerate the TOC. The promise is to have the TOC be selectable, but for now, the print-style TOC is the default for new Docs, it seems.
+
+<h3>ERROR: undefined internal link</h3>
+
+
+**Problem**
+
+The conversion notes contains an error like this:
+
+
+```
+ERROR:
+undefined internal link to this URL"#heading=h.64x194v1qq35".link text: link to an internal heading
+?Did you generate a TOC?
+```
+
+
+**Solution**
+
+First, check to see that you generated a TOC in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.)
+
+If you generated a TOC and you are still getting internal link errors, the link in the original doc may be bad. Search through the output for the link URL (something like `#heading=h.vwl3eupkcsuz`). When you find it, go back to the doc and see if that link works in the doc itself. If not, regenerate that link.
+
+<h2>Permissions</h2>
+
+
+gd2md-html will ask for permission to access the current Doc (to convert it). It requires no other permissions.
+
+<h2>Bugs</h2>
+
+
+Go to [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues) to view open bugs or to file a new bug.
