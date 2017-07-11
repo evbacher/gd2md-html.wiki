@@ -18,6 +18,7 @@ gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, reada
 * [Installing gd2md-html](#installing)
 * [Using g2dmd-html](#using)
 * [Features](#features)
+* [Sample conversions](#samples)
 * [Troubleshooting](#trouble)
 * [Permissions](#permissions)
 * [Bugs](#bugs)
@@ -132,8 +133,7 @@ This applies to both constant-width-font paragraphs and single-cell tables.
 *   **Partial selections**: If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. This is useful for converting code samples or tables.
 *   **ERRORs, WARNINGs, ALERTs**: gd2md-html output includes information about conditions that will probably require your attention (both in a comment at the top of the output and in red in the rendered output). Please proofread and correct before publishing.
 
-<h2 id=sample>Sample doc conversion</h2>
-
+<h2 id=samples>Sample doc conversions</h2>
 
 Both this document and the [sample/demo pages](https://github.com/evbacher/gd2md-html/wiki/) were converted from Google Docs using gd2md-html.
 
