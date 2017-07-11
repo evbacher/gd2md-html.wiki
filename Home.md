@@ -135,7 +135,7 @@ This applies to both constant-width-font paragraphs and single-cell tables.
 <h2 id=sample>Sample doc conversion</h2>
 
 
-Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) were converted from Google Docs using gd2md-html.
+Both this document and the [sample/demo pages](https://github.com/evbacher/gd2md-html/wiki/) were converted from Google Docs using gd2md-html.
 
 **NOTE**: Edit and proofread converted docs and make necessary adjustments before publishing.
 
