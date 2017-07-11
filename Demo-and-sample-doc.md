@@ -1,4 +1,4 @@
-<!----- Conversion time: 5.92 seconds.
+<!----- Conversion time: 6.558 seconds.
 
 
 Using this Markdown file:
@@ -10,8 +10,8 @@ Using this Markdown file:
 
 Conversion notes:
 
-* gd2md-html version 1.1β dev
-* Sat Jul 08 2017 13:42:04 GMT-0700 (PDT)
+* gd2md-html version 1.1β 
+* Mon Jul 10 2017 20:54:16 GMT-0700 (PDT)
 * Source doc: https://docs.google.com/open?id=1Zn4Cdp_OZ-qEbETwkG8reJY40TsZ_lDbLQL5lNKtw28
 
 WARNING:
