@@ -7,7 +7,7 @@ Conversion notes:
 * Source doc: https://docs.google.com/open?id=1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ
 ----->
 
-<h1>Using gd2md-html</h1>
+<h1>gd2md-html user guide</h1>
 
 
 gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file.
