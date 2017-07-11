@@ -142,11 +142,11 @@ If a conversion fails completely, file a bug against the converter at [gd2md-htm
 
 **Problem**
 
-Red marks all over the page.
+Red marks or chevons (**`>>>>>`**) all over the page.
 
 gd2md-html alerts you to known issues, warnings, or errors that require your attention by inserting alert messages in the rendered output. For example, if you use a Google Docs equation, you'll get a message like this:
 
-**>>>> equation: use MathJax/LaTeX if your publishing platform supports it.**
+**>>>>> equation: use MathJax/LaTeX if your publishing platform supports it.**
 
 **Solution**
 
