@@ -34,7 +34,12 @@ You can use the gd2md-html add-on with any Doc for which you have edit permissio
 
 
 
-1.  From the Google Docs **Add-ons** menu, select **gd2md-html > Convert**. The sidebar window opens.   
+1.  From the Google Docs **Add-ons** menu, select **gd2md-html > Convert**. The sidebar window opens.
+
+[![image alt
+text](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV/export/png)](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV/edit 
+"Click to view/edit diagram")
+   
 1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
 
 <h3>Options</h3>
