@@ -27,9 +27,6 @@ You can use the gd2md-html add-on with any Doc for which you have edit permissio
 
 
 1.  From the Google Docs **Add-ons** menu, select **gd2md-html > Convert**. The sidebar window opens.
-<!-- Add image or drawing reference and remove this comment.
-![alt_text](images/Using_gd2md0.png "image_tooltip")
--->
 1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
 
 <h3>Options</h3>
