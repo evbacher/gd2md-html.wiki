@@ -399,6 +399,12 @@ Drawings by reference</a> for details. The img URL below is a placeholder.
 alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 <img src="https://docs.google.com/a/google.com/drawings/d/12345/export/png"
 width="80%" alt="drawing">
+
+<a  href="https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/edit"
+title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/export/png"
+alt="sample drawing"/></a>
+
 </p>
 <p>
 Tip: For any drawing that you display by reference, be sure to change the
