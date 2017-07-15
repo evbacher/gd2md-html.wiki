@@ -218,3 +218,23 @@ gd2md-html will ask for permission to access the current Doc (to convert it). It
 
 
 Go to [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues) to view open bugs or to file a new bug.
+
+# See also
+
+See these links for more information about Markdown syntax and standards, and about Markdown previewers and editors.
+
+
+## Markdown previewers, editors
+
+
+
+*   StackEdit: [https://stackedit.io/editor](https://stackedit.io/editor)
+*   Classeur: [https://app.classeur.io/](https://app.classeur.io/)
+
+
+## Markdown syntax, standards information
+
+
+
+*   Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
+*   CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
