@@ -335,7 +335,10 @@ A plain image:
 <p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html-master0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/gd2md-html-master0.png "image_tooltip")
+[![Art of Steel
+pickup](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/export/png)](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/edit 
+"Click to view/edit diagram")
+
 
 
 Note that the image link will be broken until you store the image file on your server and adjust the path and width if necessary.
@@ -347,8 +350,9 @@ Alternatively, you can use a Drawing to display an image. Here's an example wher
 <p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html-master1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/gd2md-html-master1.jpg "image_tooltip")
-
+[![Natural Bridges
+beach](https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/export/png)](https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/edit 
+"Click to view/edit diagram")
 
 Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup (if your Markdown engine supports such syntax). For HTML, just add a `width="75%"` attribute to the `img` tag.
 
