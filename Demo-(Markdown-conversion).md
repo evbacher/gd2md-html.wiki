@@ -377,7 +377,9 @@ Here's an example where we've referred to a drawing by reference (after converti
 <p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">Google Drawings by reference</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
+[![Sample
+drawing](https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/export/png)](https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/edit 
+"Click to view/edit diagram")
 
 Tip: For any drawing that you display by reference, be sure to change the permissions to make it viewable by anyone with the link.
 
