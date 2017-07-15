@@ -397,8 +397,6 @@ href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">
 Drawings by reference</a> for details. The img URL below is a placeholder.
 </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next
 alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-<img src="https://docs.google.com/a/google.com/drawings/d/12345/export/png"
-width="80%" alt="drawing">
 
 <a  href="https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/edit"
 title="Click to view/edit diagram">
