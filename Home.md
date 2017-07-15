@@ -10,7 +10,7 @@ Conversion notes:
 <h1>gd2md-html user guide</h1>
 
 
-gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. [Install gd2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
+gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. [**Install gd2md-html**](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
 
 **Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents (`[TOC]`), footnotes, or definition lists.
 
