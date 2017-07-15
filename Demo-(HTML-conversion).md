@@ -328,8 +328,12 @@ inline image link here (to images/gd2md-html-master0.png). Store image on your
 image server and adjust path/filename if necessary. </span><br>(<a href="#">Back
 to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red;
 font-weight: bold">>>>>> </span></p>
-<img src="images/gd2md-html-master0.png" width="" alt="alt_text"
-title="image_tooltip">
+
+<a  href="https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/edit"
+title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/export/png"
+alt="Art of Steel"/></a>
+
 </p>
 <p>
 Note that the image link will be broken until you store the image file on your
@@ -346,8 +350,12 @@ inline image link here (to images/gd2md-html-master1.jpg). Store image on your
 image server and adjust path/filename if necessary. </span><br>(<a href="#">Back
 to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red;
 font-weight: bold">>>>>> </span></p>
-<img src="images/gd2md-html-master1.jpg" width="" alt="alt_text"
-title="image_tooltip">
+
+<a  href="https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/edit"
+title="Click to view/edit diagram">
+<img src="https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/export/png"
+alt="Natural Bridges beach"/></a>
+
 </p>
 <p>
 Tip: You can limit the width of an image in Markdown by adding (for example)
