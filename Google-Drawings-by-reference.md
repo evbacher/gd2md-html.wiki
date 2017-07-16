@@ -21,7 +21,7 @@ For example, if the drawing URL is `https://docs.google.com/a/google.com/drawing
 ```
 ![drawing](https://docs.google.com/drawings/d/12345/export/png)
 ```
-Here's a test drawing, shared publicly and included by reference:
+Here's a test drawing (which just contains a photograph), shared publicly and included by reference:
 
 ![drawing](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
 
@@ -35,7 +35,7 @@ For example, in Markdown:
 text](https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.com/drawings/d/12345/edit 
 "Click to view/edit diagram")
 ```
-Here's a rendered example (a drawing that contains an image and some drawing elements). Hover over the image to view the title and click to view the drawing:
+Here's a rendered example (a drawing that contains both a photograph and some drawing elements). Hover over the image to view the title and click to view the drawing:
 
 [![Image +
 drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit 
