@@ -19,6 +19,8 @@ gd2md-html is a Google Docs add-on that converts a Google Doc to a simple, reada
 
 If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make gd2md-html better!
 
+Thanks to Renato Mangini for inspiration: he created the conversion script at https://github.com/mangini/gdocs2md before Drive add-ons even existed.
+
 **Contents:**
 * [Installing gd2md-html](#installing-gd2md-html)
 * [Using g2dmd-html](#using-gd2md-html)
