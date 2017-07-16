@@ -37,8 +37,8 @@ text](https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.
 ```
 Here's a rendered example (a drawing that contains an image and some drawing elements). Hover over the image to view the title and click to view the drawing:
 
-[![Art of Steel
-pickup](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/export/png)](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/edit 
+[![Image +
+drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit 
 "Click to view/edit diagram")
 
 If the Markdown doesn't work (the Markdown markup is very sensitive to whitespace, including where you put newlines), use HTML:
