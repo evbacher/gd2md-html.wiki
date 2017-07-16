@@ -27,7 +27,7 @@ If you find any bugs, please file them at [https://github.com/evbacher/gd2md-htm
 * [Troubleshooting](#troubleshooting)
 * [Permissions](#permissions)
 * [Bugs](#bugs)
-* [Acknowledgements](#acknowledgements)
+* [Acknowledgements](https://github.com/evbacher/gd2md-html/wiki#acknowledgments)
 * [See also](#see-also)
 
 <h2 id=installing>Installing gd2md-html</h2>
