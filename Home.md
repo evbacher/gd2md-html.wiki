@@ -27,6 +27,7 @@ If you find any bugs, please file them at [https://github.com/evbacher/gd2md-htm
 * [Troubleshooting](#troubleshooting)
 * [Permissions](#permissions)
 * [Bugs](#bugs)
+* [Acknowledgements](#acknowledgements)
 * [See also](#see-also)
 
 <h2 id=installing>Installing gd2md-html</h2>
@@ -220,12 +221,16 @@ gd2md-html will ask for permission to access the current Doc (to convert it). It
 
 Go to [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues) to view open bugs or to file a new bug.
 
-# See also
+## Acknowledgments
+
+This add-on was inspired by the work of Renato Mangini at https://github.com/mangini/gdocs2md, who created gdocs2md before Drive add-ons existed.
+
+## See also
 
 See these links for more information about Markdown syntax and standards, and about Markdown previewers and editors.
 
 
-## Markdown previewers, editors
+### Markdown previewers, editors
 
 
 
@@ -233,7 +238,7 @@ See these links for more information about Markdown syntax and standards, and ab
 *   Classeur: [https://app.classeur.io/](https://app.classeur.io/)
 
 
-## Markdown syntax, standards information
+### Markdown syntax, standards information
 
 
 
