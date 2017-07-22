@@ -2,6 +2,7 @@
 * [Embedding a Google drawing](#embedding-a-google-drawing)
   * [Creating image markup for drawings](#creating-image-markup-for-drawings)
   * [Using an image as a link to the drawing](#using-an-image-as-a-link-to-the-drawing)
+  * [HTML markup for image link](#html-markup-for-image-link)
 
 ---
 
@@ -17,7 +18,14 @@ You can embed a Google drawing in a web page by referencing it as an image.
 
 Replace `edit` at the end of the drawing URL with `export/png` and use it as the path to your image.
 
-For example, if the drawing URL is `https://docs.google.com/a/google.com/drawings/d/12345/edit`, use this Markdown image syntax:
+For example, if the drawing URL is `https://docs.google.com/a/google.com/drawings/d/12345/edit`, use this HTML image syntax:
+
+```html
+<img src="https://docs.google.com/drawings/d/12345/export/png"
+alt="image alt text"/>
+```
+
+You can do the same thing in Markdown:
 
 ```
 ![drawing](https://docs.google.com/drawings/d/12345/export/png)
@@ -42,7 +50,7 @@ Here's a rendered example (a drawing that contains both a photograph and some dr
 drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit 
 "Click to view/edit diagram")
 
-## HTML markup for drawing reference
+## HTML markup for image link
 
 If you are publishing an HTML page or the Markdown doesn't work (the Markdown markup is very sensitive to whitespace, including where you put newlines), use HTML to create the image and the link:
 
