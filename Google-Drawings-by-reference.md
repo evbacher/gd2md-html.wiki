@@ -42,7 +42,9 @@ Here's a rendered example (a drawing that contains both a photograph and some dr
 drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit 
 "Click to view/edit diagram")
 
-If the Markdown doesn't work (the Markdown markup is very sensitive to whitespace, including where you put newlines), use HTML:
+## HTML markup for drawing reference
+
+If you are publishing an HTML page or the Markdown doesn't work (the Markdown markup is very sensitive to whitespace, including where you put newlines), use HTML to create the image and the link:
 
 ```
 <a  href="https://docs.google.com/drawings/d/12345/edit"
