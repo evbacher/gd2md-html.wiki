@@ -115,7 +115,6 @@ You can have a code block within a list item, as long as you indent the code  (i
 
         ```
         $ cat file | grep dog | wc
-
         ```
 
 
