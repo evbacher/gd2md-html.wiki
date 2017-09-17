@@ -10,7 +10,9 @@ Conversion notes:
 <h1>gd2md-html user guide</h1>
 
 
-gd2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. [**Install gd2md-html**](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
+gd2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. gd2md-html requires minimal permissions: it will ask for permission to access the current Doc (to convert it). It requires no other permissions.
+
+*  [**Install gd2md-html**](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
 
 > **Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support
 > a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading 
@@ -58,7 +60,7 @@ sidebar](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV
 
 *   **Demote headings (H1 → H2, etc.)**: If you have used multiple Heading 1 headings in your Doc, choose this option to demote all heading levels to conform with g3doc standards (single H1 as title, H2 as top-level heading in the text body).
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
-
+*   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
 <h3>Using gd2md-html output</h3>
 
 
