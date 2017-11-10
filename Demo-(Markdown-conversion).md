@@ -1,4 +1,4 @@
-<!----- Conversion time: 6.558 seconds.
+<!----- Conversion time: 5.43 seconds.
 
 
 Using this Markdown file:
@@ -10,23 +10,23 @@ Using this Markdown file:
 
 Conversion notes:
 
-* gd2md-html version 1.1β 
-* Mon Jul 10 2017 20:54:16 GMT-0700 (PDT)
-* Source doc: https://docs.google.com/open?id=1Zn4Cdp_OZ-qEbETwkG8reJY40TsZ_lDbLQL5lNKtw28
+* gd2md-html version 1.0β9
+* Thu Nov 09 2017 21:06:43 GMT-0800 (PST)
+* Source doc: https://docs.google.com/open?id=1KdK7bIKoOnUeuWAbloDYkLpBttaH22u-wQ9z85Ec0lo
 
 WARNING:
-Inline drawings not supported: look for ">>>>>  GDC alert:  inline drawings..." in output.
+Inline drawings not supported: look for ">>>>>  gd2md-html alert:  inline drawings..." in output.
 
 
 WARNING:
-You have some equations: look for ">>>>>  GDC alert:  equation..." in output.
+You have some equations: look for ">>>>>  gd2md-html alert:  equation..." in output.
 
-* This document has images: check for >>>>>  GDC alert:  inline image link in generated source and store images to your server.
+* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
 
-<p style="color: red; font-weight: bold">>>>>>  GDC alert:  ERRORs: 0; WARNINGs: 2; ALERTS: 6.</p>
-<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  GDC alert:  for specific instances that need correction.</ul>
+<p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 2; ALERTS: 6.</p>
+<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  gd2md-html alert:  for specific instances that need correction.</ul>
 
 <p style="color: red; font-weight: bold">Links to alert messages:</p><a href="#gdcalert1">alert1</a>
 <a href="#gdcalert2">alert2</a>
@@ -38,18 +38,23 @@ You have some equations: look for ">>>>>  GDC alert:  equation..." in output.
 <p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
 
 
+This is a raw conversion from a Google Doc.
+
 <h1>gd2md-html sample/demo doc</h1>
 
 
 This page demonstrates the features of gd2md-html conversion from a Google Doc to a simple Markdown or HTML file. 
 
-**Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents (`[TOC]`), footnotes, or definition lists.
+**Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading IDs and replace them with their own generated IDs. You'll have to do some manual adjustments, depending on your target environment.
 
-If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make gd2md-html better!
 
 [TOC]
 
+
+**Note**: If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make gd2md-html better!
+
 <h2 id="headings">Headings</h2>
+
 
 gd2md-html converts headings to the corresponding heading level in Markdown or HTML. If you use a lot of `Heading 1` headings in your Doc, but you want to adhere to the HTML convention of only a single H1 heading per page, you can use the `Demote headings` option.
 
@@ -57,6 +62,8 @@ gd2md-html converts headings to the corresponding heading level in Markdown or H
 
 
 If you generate a table of contents in your Doc, gd2md-html will create IDs for each heading. If your Markdown environment does not handle heading attributes, you can chose the `HTML headings/IDs` option.
+
+Note that some Markdown environments strip heading IDs and generate their own.
 
 <h2 id="basic-paragraphs">Basic paragraphs</h2>
 
@@ -115,7 +122,50 @@ You can have a code block within a list item, as long as you indent the code  (i
 
         ```
         $ cat file | grep dog | wc
+
         ```
+
+
+<h3>Lists with embedded paragraphs</h3>
+
+
+Note: Works for Markdown, still a known issue for HTML.
+
+
+
+*   A bullet list with an additional paragraph:
+
+    This is another paragraph.
+
+
+    This is a new paragraph, but also part of this list item. It should be indented
+
+*   Another item.
+    *   A nested item.
+
+        This is a new paragraph within the nested item.
+
+
+        ```
+        // Some code after a nested paragraph.
+        callSomeFunction();
+        ```
+
+
+*   Another list item.
+*   And another.
+    *   Nested
+
+        A paragraph within a list item.
+
+        *   Nested
+
+            A paragraph within a list item.
+
+    *   Reducing the nesting level.
+*   First-level list item.
+
+<h3>A regular paragraph.</h3>
 
 
 <h3 id="definition-lists">Definition lists</h3>
@@ -124,7 +174,7 @@ You can have a code block within a list item, as long as you indent the code  (i
 Because Google Docs does not have a definition list element, gd2md-html uses a simple but explicit syntax that is similar to the kramdown syntax for definition lists:
 
 
-```none
+```
 ?term on a line by itself (starting with a question mark)
 :Definition preceded by a colon.
 ```
@@ -134,7 +184,7 @@ Because Google Docs does not have a definition list element, gd2md-html uses a s
 
 
 
-```none
+```
 ? term
 : Definition here.
 
@@ -157,7 +207,7 @@ term2
 :  First paragraph of definition.
 :  Second paragraph of definition.
 
-A term that has some ***crazy formatting*** and `characters` (not recommended)//.
+A term that has some **_crazy formatting_** and `characters` (not recommended)//.
 :  Definition of crazy term.
 
 
@@ -169,7 +219,7 @@ But a definition term cannot be empty:
 ?
 
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: Definition &darr;&darr; outside of definition list. Missing preceding term(s)? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: Definition &darr;&darr; outside of definition list. Missing preceding term(s)? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 : Empty term above causes an error here.
@@ -177,7 +227,7 @@ But a definition term cannot be empty:
 <h2 id="code-blocks">Code blocks</h2>
 
 
-A code block (note that by default, gd2md-html does *not* add language descriptors to code blocks, but see [Code Blocks with lang specification](#code-blocks-with-lang-specification)):
+A code block (note that by default, gd2md-html does _not_ add language descriptors to code blocks, but see [Code Blocks with lang specification](#code-blocks-with-lang-specification)):
 
 
 ```
@@ -218,20 +268,19 @@ func main() {
 
 gd2md-html supports an optional lang specification on the first line of the code sample (in the Doc source). The syntax is: <code>lang: <em>langspec</em></code>
 
-For example, here is a code block that specifies `lang: none` on the first line:
+For example, here is a code block that specifies `lang:c` on the first line:
 
 
-```none
-package main
-import "fmt"
-
-func main() {
-	fmt.Println("Hello, 世界")
+```c
+#include<stdio.h>
+main()
+{
+    printf("Hello World");
 }
 ```
 
 
-This also works in single-cell tables: here's one that specifies `lang: java` on the first line:
+This also works in single-cell tables: here is a single-cell table that specifies `lang: java` on the first line:
 
 
 ```java
@@ -331,13 +380,10 @@ A plain image:
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html-master0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/html-sample0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-[![Art of Steel
-pickup](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/export/png)](https://docs.google.com/drawings/d/14Ygvhfj4ZRq9pFDkrr02stTcMPz4z6mD6yl02b6Xgxo/edit 
-"Click to view/edit diagram")
-
+![alt_text](images/html-sample0.png "image_tooltip")
 
 
 Note that the image link will be broken until you store the image file on your server and adjust the path and width if necessary.
@@ -346,12 +392,11 @@ Alternatively, you can use a Drawing to display an image. Here's an example wher
 
 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline image link here (to images/gd2md-html-master1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/html-sample1.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-[![Natural Bridges
-beach](https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/export/png)](https://docs.google.com/drawings/d/1CN2_eC2jHfz94dLSdHWKI6cqlNF91Fyz6CBa-KvaLgA/edit 
-"Click to view/edit diagram")
+![alt_text](images/html-sample1.jpg "image_tooltip")
+
 
 Tip: You can limit the width of an image in Markdown by adding (for example) `{width="75%"}` after the link markup (if your Markdown engine supports such syntax). For HTML, just add a `width="75%"` attribute to the `img` tag.
 
@@ -362,7 +407,7 @@ Google Docs does not provide an API for accessing the data in a Google Drawing. 
 
 
 
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">Google Drawings by reference</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">Google Drawings by reference</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 ![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
@@ -373,12 +418,10 @@ Here's an example where we've referred to a drawing by reference (after converti
 
 
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">Google Drawings by reference</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline drawings not supported directly from Docs. You may want to copy the inline drawing to a standalone drawing and export by reference. See <a href="https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference">Google Drawings by reference</a> for details. The img URL below is a placeholder. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-[![Sample
-drawing](https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/export/png)](https://docs.google.com/drawings/d/1QMaVekg5GIMMATboi9Un0pR4kxxrbLza2tcRbGhU6fQ/edit 
-"Click to view/edit diagram")
+![drawing](https://docs.google.com/a/google.com/drawings/d/12345/export/png)
 
 Tip: For any drawing that you display by reference, be sure to change the permissions to make it viewable by anyone with the link.
 
@@ -391,7 +434,7 @@ A Google Docs equation:
 
 
 
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  GDC alert: equation: use MathJax/LaTeX if your publishing platform supports it. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: equation: use MathJax/LaTeX if your publishing platform supports it. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 
@@ -423,7 +466,7 @@ They should appear as in this RTL paragraph:
 
 A sentence with <sub>subscript</sub> and <sup>superscript</sup> and some more regular text and <sup><a href="http://www.google.com">a link to Google</a></sup>.
 
-And more <sub><strong>bold</strong></sub> and <sup><code>mixed<strong><em> </em>bold<em> italic </em></strong>code</code></sup> and some more text. Some *italic text*.
+And more <sub><strong>bold</strong></sub> and <sup><code>mixed<strong><em> </em>bold<em> italic </em></strong>code</code></sup> and some more text. Some _italic text_.
 
 Another paragraph with **some bold text**.
 
