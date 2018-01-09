@@ -40,7 +40,7 @@ You have some equations: look for ">>>>>  gd2md-html alert:  equation..." in out
 
 
 <p>
-This is a raw conversion from a Google Doc.
+This is a raw conversion from a Google Doc (<a href="https://docs.google.com/document/d/1KdK7bIKoOnUeuWAbloDYkLpBttaH22u-wQ9z85Ec0lo/">link to original Google Doc</a>).
 </p>
 <h1>gd2md-html sample/demo doc</h1>
 
