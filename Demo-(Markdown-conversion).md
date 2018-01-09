@@ -38,7 +38,7 @@ You have some equations: look for ">>>>>  gd2md-html alert:  equation..." in out
 <p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
 
 
-This is a raw conversion from a Google Doc.
+This is a raw conversion from a Google Doc ([link to original Google Doc](https://docs.google.com/document/d/1KdK7bIKoOnUeuWAbloDYkLpBttaH22u-wQ9z85Ec0lo/)).
 
 <h1>gd2md-html sample/demo doc</h1>
 
