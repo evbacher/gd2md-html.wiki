@@ -229,8 +229,15 @@ If you generated a TOC and you are still getting internal link errors, the link 
 
 <h2 id="permissions">Permissions</h2>
 
+The gd2md-html add-on does not collect or distribute any information about you or about the documents being converted.
 
-gd2md-html will ask for permission to access the current Doc (to convert it). It requires no other permissions.
+gd2md-html will ask for permission to access the current Doc (to convert it). gd2md-html reads the Doc content and structure; it does not change any content.
+
+gd2md-html will also ask for permission to display a sidebar. It uses the sidebar to display action buttons and option checkboxes as well as the converted text (Markdown or HTML).
+
+It requires no other permissions.
+
+See the official privacy policy for gd2md-html here: https://sites.google.com/site/edbacher/home/gd2md-html-privacy-policy.
 
 <h2 id="bugs">Bugs</h2>
 
