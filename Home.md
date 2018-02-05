@@ -10,8 +10,8 @@ Conversion notes:
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
-> **Note**: If you're using Chrome, and the sidebar buttons and checkboxes are inactive for this add-on, try
-> changing the Chrome zoom level to less than 100% (Cmd/- or Ctrl/-). There's a Chrome bug that is affecting 
+> **Note**: If you are using Chrome, and the sidebar buttons and checkboxes are inactive for this add-on, try
+> changing the Chrome zoom level to less than 100% (Cmd/- or Ctrl/-). There is a Chrome bug that is affecting 
 > the sidebar iframe.
 
 
