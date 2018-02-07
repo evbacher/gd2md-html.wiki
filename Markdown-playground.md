@@ -19,3 +19,26 @@ But it renders fine (except there is no line break):
 
 This is a line with a soft line **break (shift-enter) here
 Followed** by some more text.
+
+### Soft line-breaks done properly
+
+Proper Markdown for soft line-breaks (shift-enter):
+
+```
+lineBreak \
+This line contains a shift-enter soft line-break here \
+This bit is after the line break.
+```
+
+Some rendered soft line-breaks:
+
+lineBreak \
+This line contains a shift-enter soft line-break here \
+This bit is after the line break.
+
+This is a line with some bold text interrupted by a soft line **break (shift-enter) here \
+Followed by more bold** and some more regular text.
+
+This paragraph has an explicit line-break (Enter) here.
+
+And this is a separate paragraph.
