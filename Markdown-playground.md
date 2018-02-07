@@ -22,6 +22,9 @@ Followed** by some more text.
 
 ### Soft line-breaks done properly
 
+While Google Docs doesn't know specifically about soft line-breaks, it is possible to
+search and replace the `\r` characters that represent them. We will do this soon.
+
 Proper Markdown for soft line-breaks (shift-enter):
 
 ```
