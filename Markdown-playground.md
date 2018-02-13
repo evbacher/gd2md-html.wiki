@@ -2,6 +2,8 @@ Note: This a page for testing out github-Markdown formatting.
 
 ## Checkboxes
 
+In the Github wiki, these format like checkboxes, but they are not active.
+
 - [ ] whole chicken, shallots
 - [ ] case of Racer 5
 
