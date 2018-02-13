@@ -1,5 +1,10 @@
 Note: This a page for testing out github-Markdown formatting.
 
+## Checkboxes
+
+- [ ] whole chicken, shallots
+- [ ] case of Racer 5
+
 ## Formatted text and soft line breaks
 
 There's no way to detect a soft line break in a Doc using Apps Script, so if you have some bold
