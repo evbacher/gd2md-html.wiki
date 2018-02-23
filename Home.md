@@ -111,6 +111,8 @@ Support for both Markdown and HTML conversion, unless noted.
 
 *   **Basic elements**: Paragraphs, lists, inline code, links.
 *   **Headings**: Heading levels convert directly, unless you choose the option to demote heading levels.
+*   **Line breaks**: If you use shift-enter to insert an explicit line break, the converter will preserve that 
+line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
 *   **Intra-document links**: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC.
 *   **Mixed inline code**: gd2md-html may fall back to HTML to handle mixed code spans in normal text properly.
 *   **Definition lists**: gd2md-html supports simple definition lists. See the [sample doc](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) for details and examples:
