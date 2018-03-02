@@ -1,4 +1,4 @@
-<!----- Conversion time: 0.617 seconds.
+<!----- Conversion time: 0.644 seconds.
 
 
 Using this Markdown file:
@@ -11,28 +11,27 @@ Using this Markdown file:
 Conversion notes:
 
 * gd2md-html version 1.0β10
-* Thu Mar 01 2018 17:43:44 GMT-0800 (PST)
-* Source doc: https://docs.google.com/open?id=1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ
+* Thu Mar 01 2018 17:45:40 GMT-0800 (PST)
+* Source doc: https://docs.google.com/open?id=1X35-LzVBsJfSKtQd9r9kFTOT4jnaf3uP9_aFRalSlDM
 * This is a partial selection. Check to make sure intra-doc links work.
 ----->
 
 
 
+## Code blocks
 
-*   **Code block language specification**: You can optionally specify the language for a code block by specifying `lang: langspec` as the first line. For example this code block (in your Google Doc):
+A code block (note that by default, gd2md-html does _not_ add language descriptors to code blocks.
 
 
 ```
+package main
 
+import "fmt"
 
-        lang:java
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, World");
-    }
+func main() {
+	fmt.Println("Hello, 世界")
 }
 ```
 
 
-
-        renders as:
+A single-cell table also becomes a code block:
