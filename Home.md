@@ -10,18 +10,18 @@ Conversion notes:
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
-<h2>Using gd2md-html</h2>
+<h2>Using GD2md-html</h2>
 
 ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
 
-gd2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. gd2md-html lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform.
+GD2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. GD2md-html lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform.
 
 
 
-*   **[Install gd2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf)**.
+*   **[Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf)**.
 
-gd2md-html requires minimal permissions: it will ask for permission to access the current Doc (to convert it) and permission to create a sidebar (the user interface). It requires no other permissions.
+GD2md-html requires minimal permissions: it will ask for permission to access the current Doc (to convert it) and permission to create a sidebar (the user interface). It requires no other permissions.
 
 > **Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support
 > a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading 
@@ -29,13 +29,13 @@ gd2md-html requires minimal permissions: it will ask for permission to access th
 > target environment.
 
 
-If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make gd2md-html better.
+If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make GD2md-html better.
 
 Thanks to Renato Mangini for inspiration: he created the conversion script at [https://github.com/mangini/gdocs2md](https://github.com/mangini/gdocs2md) before Drive add-ons even existed!
 
 **Contents:**
-* [Installing gd2md-html](#installing-gd2md-html)
-* [Using g2dmd-html](#using-gd2md-html)
+* [Installing GD2md-html](#installing-gd2md-html)
+* [Using GD2md-html](#using-gd2md-html)
 * [Features](#features)
 * [Sample conversion](#sample-conversion)
 * [Troubleshooting](#troubleshooting)
@@ -44,25 +44,25 @@ Thanks to Renato Mangini for inspiration: he created the conversion script at [h
 * [Acknowledgements](#acknowledgements)
 * [See also](#see-also)
 
-<h2 id="installing-gd2md-html">Installing gd2md-html</h2>
+<h2 id="installing-gd2md-html">Installing GD2md-html</h2>
 
 
-Install gd2md-html from the [Google Docs add-on store](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
+Install GD2md-html from the [Google Docs add-on store](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf).
 
-<h2 id="using-gd2md-html">Using gd2md-html</h2>
-
-
-You can use the gd2md-html add-on with any Doc for which you have edit permission. If you only have view permission, make a copy.
+<h2 id="using-gd2md-html">Using GD2md-html</h2>
 
 
-
-1.  From the Google Docs **Add-ons** menu, select **gd2md-html > Convert**. The sidebar window opens:
-
-
-    [![gd2md-html sidebar](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/export/png)](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/edit "Click to view/edit diagram")
+You can use the GD2md-html add-on with any Doc for which you have edit permission. If you only have view permission, make a copy.
 
 
-1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
+
+1.  From the Google Docs **Add-ons** menu, select **GD2md-html > Convert**. The sidebar window opens:
+
+
+    [![GD2md-html sidebar](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/export/png)](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/edit "Click to view/edit diagram")
+
+
+1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, GD2md-html will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
 
 <h3 id="options">Options</h3>
 
@@ -73,7 +73,7 @@ You can use the gd2md-html add-on with any Doc for which you have edit permissio
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
 
-<h3 id="using-gd2md-html-output">Using gd2md-html output</h3>
+<h3 id="using-gd2md-html-output">Using GD2md-html output</h3>
 
 
 To use the output, copy the entire text to the clipboard and paste it into either a Markdown or HTML file.
@@ -83,7 +83,7 @@ If there are any errors or warnings during the conversion, they will appear in t
 <h3 id="images">Images</h3>
 
 
-gd2md-html creates placeholder markup for images. You will need to move images to your server and change the path in the image tags to match the image location.
+GD2md-html creates placeholder markup for images. You will need to move images to your server and change the path in the image tags to match the image location.
 
 <h3 id="drawings">Drawings</h3>
 
@@ -105,8 +105,8 @@ Support for both Markdown and HTML conversion, unless noted.
 *   **Line breaks**: If you use shift-enter to insert an explicit line break, the converter will preserve that 
 line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
 *   **Intra-document links**: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC.
-*   **Mixed inline code**: gd2md-html may fall back to HTML to handle mixed code spans in normal text properly.
-*   **Definition lists**: gd2md-html supports simple definition lists. See the [sample doc](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) for details and examples:
+*   **Mixed inline code**: GD2md-html may fall back to HTML to handle mixed code spans in normal text properly.
+*   **Definition lists**: GD2md-html supports simple definition lists. See the [sample doc](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) for details and examples:
 
     ```
     Definition list syntax (in a Google Doc):
@@ -142,7 +142,7 @@ line break, inserting a <code>\\</code> at the end of the line for Markdown, or 
 
 
 *   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML.
-*   **Images**: gd2md-html creates image links. You will need to save images to your web server and adjust the image paths.
+*   **Images**: GD2md-html creates image links. You will need to save images to your web server and adjust the image paths.
 *   **Footnotes**: Footnotes convert to standard Markdown footnotes, and corresponding markup in HTML.
 *   **Right-to-left languages**: Embedded RTL text or RTL paragraphs display properly in the converted output.
 
@@ -151,23 +151,23 @@ line break, inserting a <code>\\</code> at the end of the line for Markdown, or 
 
 
 
-*   **Partial selections**: If you select part of the document, gd2md-html will convert only the selection. Otherwise it will convert the entire document. This is useful for converting code samples or tables.
-*   **ERRORs, WARNINGs, ALERTs**: gd2md-html output includes information about conditions that will probably require your attention (both in a comment at the top of the output and in red in the rendered output). Please proofread and correct before publishing.
+*   **Partial selections**: If you select part of the document, GD2md-html will convert only the selection. Otherwise it will convert the entire document. This is useful for converting code samples or tables.
+*   **ERRORs, WARNINGs, ALERTs**: GD2md-html output includes information about conditions that will probably require your attention (both in a comment at the top of the output and in red in the rendered output). Please proofread and correct before publishing.
 
 <h2 id="sample-conversion">Sample conversion</h2>
 
 
-Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) were converted from Google Docs using gd2md-html.
+Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-html/wiki/Demo-and-sample-doc) were converted from Google Docs using GD2md-html.
 
 <h2 id="troubleshooting">Troubleshooting</h2>
 
 
-If you find trouble that's not noted here, please file a bug at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
+If you find trouble that's not noted here, please file a bug at [GD2md-html bugs](https://github.com/evbacher/gd2md-html/issues).
 
 <h3 id="conversion-error">Conversion error</h3>
 
 
-If a conversion fails completely, file a bug against the converter at [gd2md-html bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
+If a conversion fails completely, file a bug against the converter at [GD2md-html bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
 
 **TIP**: You can do a crude sort of binary search to localize the problem by selecting the first half of the doc and converting. Change and/or reduce the selection until you find the offending portion of the document. You may be able to work around the problem, but please still file a bug! (And note the area of the problem if you localized it. Thanks!)
 
@@ -178,7 +178,7 @@ If a conversion fails completely, file a bug against the converter at [gd2md-htm
 
 Red marks all over the page.
 
-gd2md-html alerts you to known issues, warnings, or errors that require your attention by inserting alert messages in the rendered output. For example, if you use a Google Docs equation, you'll get a message like this:
+GD2md-html alerts you to known issues, warnings, or errors that require your attention by inserting alert messages in the rendered output. For example, if you use a Google Docs equation, you'll get a message like this:
 
 **>>>>> equation: use MathJax/LaTeX if your publishing platform supports it.**
 
@@ -191,7 +191,7 @@ Address the problem and remove the message from the Markdown/HTML file before pu
 
 **Problem**
 
-gd2md-html does not generate heading IDs and intra-document links properly if you're using a Doc that has the new-style TOC (with page numbers). Currently, gd2md-html requires the old-style ("blue links") TOC to correctly generate heading IDs and intra-document links.
+GD2md-html does not generate heading IDs and intra-document links properly if you're using a Doc that has the new-style TOC (with page numbers). Currently, GD2md-html requires the old-style ("blue links") TOC to correctly generate heading IDs and intra-document links.
 
 **Solution**
 
@@ -226,15 +226,15 @@ If you generated a TOC and you are still getting internal link errors, the link 
 
 <h2 id="permissions">Permissions</h2>
 
-The gd2md-html add-on does not collect or distribute any information about you or about the documents being converted.
+The GD2md-html add-on does not collect or distribute any information about you or about the documents being converted.
 
-gd2md-html will ask for permission to access the current Doc (to convert it). gd2md-html reads the Doc content and structure; it does not change any content.
+GD2md-html will ask for permission to access the current Doc (to convert it). GD2md-html reads the Doc content and structure; it does not change any content.
 
-gd2md-html will also ask for permission to display a sidebar. It uses the sidebar to display action buttons and option checkboxes as well as the converted text (Markdown or HTML).
+GD2md-html will also ask for permission to display a sidebar. It uses the sidebar to display action buttons and option checkboxes as well as the converted text (Markdown or HTML).
 
 It requires no other permissions.
 
-See the official privacy policy for gd2md-html here: https://sites.google.com/site/edbacher/home/gd2md-html-privacy-policy.
+See the official privacy policy for GD2md-html here: https://sites.google.com/site/edbacher/home/gd2md-html-privacy-policy.
 
 <h2 id="bugs">Bugs</h2>
 
