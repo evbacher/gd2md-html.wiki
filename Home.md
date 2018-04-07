@@ -248,21 +248,18 @@ This add-on was inspired by the work of Renato Mangini at [https://github.com/ma
 
 <h2 id="see-also">See also</h2>
 
-
 See these links for more information about Markdown syntax and standards, and about Markdown previewers and editors.
 
 <h3 id="markdown-previewers-editors">Markdown previewers, editors</h3>
-
-
-
 
 *   StackEdit: [https://stackedit.io/editor](https://stackedit.io/editor)
 *   Classeur: [https://app.classeur.io/](https://app.classeur.io/)
 
 <h3 id="markdown-syntax-standards-information">Markdown syntax, standards information</h3>
 
-
-
-
 *   Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
 *   CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
+
+<h2>Articles about GD2md-html</h2>
+
+*   Tom Johnson: I'd Rather be Writing: [Convert Google Docs content to Markdown or HTML using the gd2md-html add-on](http://idratherbewriting.com/2017/09/22/convert-google-docs-to-markdown/)
