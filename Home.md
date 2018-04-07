@@ -261,6 +261,6 @@ See these links for more information about Markdown syntax and standards, and ab
 *   Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
 *   CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
 
-<h1 id="articles-about-gd2md-html">Articles about GD2md-html</h1>
+<h2 id="articles-about-gd2md-html">Articles about GD2md-html</h2>
 
 *   Tom Johnson: I'd Rather be Writing: [Convert Google Docs content to Markdown or HTML using the gd2md-html add-on](http://idratherbewriting.com/2017/09/22/convert-google-docs-to-markdown/)
