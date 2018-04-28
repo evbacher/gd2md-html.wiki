@@ -15,7 +15,7 @@ Conversion notes:
 ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
 
-GD2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML file. GD2md-html lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform.
+GD2md-html is a free Google Docs add-on that converts a Google Doc (or part of a Google Doc) to a simple, readable Markdown or HTML file. GD2md-html lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform.
 
 
 
