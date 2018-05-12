@@ -264,6 +264,7 @@ See these links for more information about Markdown syntax and standards, and ab
 
 <h2 id="articles-about-gd2md-html">Articles about GD2md-html</h2>
 
+*   [15 useful add-ons for Google Docs](https://lifehacker.ru/dopolneniya-google-docs/) (translated from Russian Lifehacker): "This add-on allows you to instantly convert all text from a document to a Markdown or HTML format. It does an excellent job not only with headings and various selections, but also with pictures, tables and other content."
 *   Hudson's Bay Company recommends using GD2md-html for their tech blog: [Convert your Google Doc to Markdown](https://tech.hbc.com/2018-04-12-non-technical-guide-to-posting-to-the-blog.html#step-3-convert-your-google-doc-to-markdown)
 *   Tom Johnson: I'd Rather be Writing: [Convert Google Docs content to Markdown or HTML using the gd2md-html add-on](http://idratherbewriting.com/2017/09/22/convert-google-docs-to-markdown/)
 *   Zapier Blog: [The 32 Best Google Docs Add-ons in 2017](https://zapier.com/blog/best-google-docs-addons/) (search for `gd2md-html`): They mistakenly report that GD2md-html does not convert a selection, but they also say: *It worked almost perfectly in our tests—much better than the other Markdown export add-ons.*
