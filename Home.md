@@ -263,6 +263,7 @@ See these links for more information about Markdown syntax and standards, and ab
 
 <h2 id="articles-about-gd2md-html">Articles about GD2md-html</h2>
 
+*   Sarah Maddox uses GD2md-html to [convert her Trilby Trench novels to HTML](https://ffeathers.wordpress.com/2018/04/15/building-an-amazon-kindle-book-via-html-and-opf/) for Kindle publication.
 *   [15 useful add-ons for Google Docs](https://lifehacker.ru/dopolneniya-google-docs/) (translated from Russian Lifehacker): "This add-on allows you to instantly convert all text from a document to a Markdown or HTML format. It does an excellent job not only with headings and various selections, but also with pictures, tables and other content."
 *   Hudson's Bay Company recommends using GD2md-html for their tech blog: [Convert your Google Doc to Markdown](https://tech.hbc.com/2018-04-12-non-technical-guide-to-posting-to-the-blog.html#step-3-convert-your-google-doc-to-markdown)
 *   Tom Johnson: I'd Rather be Writing: [Convert Google Docs content to Markdown or HTML using the gd2md-html add-on](http://idratherbewriting.com/2017/09/22/convert-google-docs-to-markdown/)
