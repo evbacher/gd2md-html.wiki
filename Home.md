@@ -69,11 +69,10 @@ You can use the GD2md-html add-on with any Doc for which you have edit permissio
 <h3 id="options">Options</h3>
 
 
-
-
 *   **Demote headings (H1 → H2, etc.)**: If you have used multiple Heading 1 headings in your Doc, choose this option to demote all heading levels to conform with g3doc standards (single H1 as title, H2 as top-level heading in the text body).
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
+*   **Allow HTML tags**: By default, angle brackets (`<`) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select this option to preserve them. Or, if you just want to use an occasional HTML tag, you can escape the opening angle bracket like this: `\<tag>text\</tag>`.
 
 <h3 id="using-gd2md-html-output">Using GD2md-html output</h3>
 
