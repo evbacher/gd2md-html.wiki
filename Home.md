@@ -220,9 +220,11 @@ undefined internal link to this URL"#heading=h.64x194v1qq35".link text: link to 
 
 **Solution**
 
-First, check to see that you generated a TOC in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.)
+First, check to see that you generated a table of contents (TOC) in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.)
 
-If you generated a TOC and you are still getting internal link errors, the link in the original doc may be bad. Search through the output for the link URL (something like `#heading=h.vwl3eupkcsuz`). When you find it, go back to the doc and see if that link works in the doc itself. If not, regenerate that link.
+If you generated a TOC and you are still getting internal link errors, the heading link in the original TOC may be stale. Try regenerating the TOC in your Google Doc, then convert the document again.
+
+To check for staleness: search through the converted output for the link URL (something like #heading=h.vwl3eupkcsuz). When you find it, go back to the doc and see if that link works in the doc itself (by appending #heading=h.vwl3eupkcsuz or similar to the end of the doc URL).
 
 <h2 id="permissions">Permissions</h2>
 
