@@ -1,7 +1,5 @@
 <!----- Conversion time: 2.446 seconds.
 
-<title>Convert a Google Doc to Markdown or HTML</title>
-
 Conversion notes:
 
 * gd2md-html version 1.0β9
@@ -10,7 +8,7 @@ Conversion notes:
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
-<h2>Using GD2md-html: convert a Google Doc to Markdown or HTML</h2>
+<h1>Using GD2md-html: convert a Google Doc to Markdown or HTML</h1>
 
 ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
