@@ -10,7 +10,7 @@ Conversion notes:
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
-<h2>Using GD2md-html</h2>
+<h2>Using GD2md-html: convert a Google Doc to Markdown or HTML</h2>
 
 ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
