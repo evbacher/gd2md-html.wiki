@@ -253,7 +253,6 @@ See these links for more information about Markdown syntax and standards, and ab
 <h3 id="markdown-previewers-editors">Markdown previewers, editors</h3>
 
 *   StackEdit: [https://stackedit.io/editor](https://stackedit.io/editor)
-*   Classeur: [https://app.classeur.io/](https://app.classeur.io/)
 
 <h3 id="markdown-syntax-standards-information">Markdown syntax, standards information</h3>
 
