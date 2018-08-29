@@ -139,7 +139,7 @@ line break, inserting a <code>\\</code> at the end of the line for Markdown, or 
 
 
 
-*   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML.
+*   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML. Full support for merged rows and columns.
 *   **Images**: GD2md-html creates image links. You will need to save images to your web server and adjust the image paths.
 *   **Footnotes**: Footnotes convert to standard Markdown footnotes, and corresponding markup in HTML.
 *   **Right-to-left languages**: Embedded RTL text or RTL paragraphs display properly in the converted output.
