@@ -17,8 +17,8 @@ GD2md-html is a free Google Docs add-on that converts a Google Doc to a simple, 
 
 
 
-*   **[Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf)**.
-*   Join the **[GD2md-html group](https://groups.google.com/forum/#!forum/gd2md-html)**: Join this group for announcements, questions, and discussion about GD2md-html. Low traffic.
+1.   **[Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf)**.
+2.   Join the **[GD2md-html group](https://groups.google.com/forum/#!forum/gd2md-html)**: Join this group for announcements, questions, and discussion about GD2md-html. Low traffic.
 
 GD2md-html requires minimal permissions: it will ask for permission to access the current Doc (to convert it) and permission to create a sidebar (the user interface). It requires no other permissions.
 
