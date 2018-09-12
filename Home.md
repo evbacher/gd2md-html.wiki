@@ -8,27 +8,29 @@ Conversion notes:
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
-<h1>Using GD2md-html: convert a Google Doc to Markdown or HTML</h1>
+<h1>GD2md-html: convert a Google Doc to Markdown or HTML</h1>
 
 ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
 
-GD2md-html is a free Google Docs add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. GD2md-html lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform. GD2md-html also lets you select and convert part of a Google Doc. To get started:
+<h2>GD2md-html quick start: </h2>
 
+1.  [Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf) from the Chrome web store.
+1.  From the Google Docs Add-ons menu in a Google Doc, select **GD2md-html > Convert**.
+1.  Use the **Markdown** or **HTML** buttons in the sidebar window to convert your document to either Markdown or HTML.
+1.  Copy the entire text from the text area in the sidebar to the clipboard and paste it into either a Markdown or HTML file.
+1.  View the rendered page using a web browser or your publishing tools.
 
+<h2 id="details">Details</h2>
 
-1.   **[Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf)**.
-2.   Join the **[GD2md-html group](https://groups.google.com/forum/#!forum/gd2md-html)**: Join this group for announcements, questions, and discussion about GD2md-html. Low traffic.
 
 GD2md-html requires minimal permissions: it will ask for permission to access the current Doc (to convert it) and permission to create a sidebar (the user interface). It requires no other permissions.
 
-> **Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support
-> a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading 
-> IDs and replace them with their own generated IDs. You'll have to do some manual adjustments, depending on your 
-> target environment.
-
+**Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading IDs and replace them with their own generated IDs. You'll have to do some manual adjustments, depending on your target environment.
 
 If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make GD2md-html better.
+
+Join the [GD2md-html group](https://groups.google.com/forum/#!forum/gd2md-html) group for announcements, questions, and discussion about GD2md-html. Low traffic.
 
 Thanks to Renato Mangini for inspiration: he created the conversion script at [https://github.com/mangini/gdocs2md](https://github.com/mangini/gdocs2md) before Drive add-ons even existed!
 
