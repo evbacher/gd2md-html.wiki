@@ -102,6 +102,7 @@ Support for both Markdown and HTML conversion, unless noted.
 
 
 *   **Basic elements**: Paragraphs, lists, inline code, links.
+*   **Text formatting**: _italic_, **bold**, ~~strikethrough~~, `inline code`, and <code><em>combinations</em> of <strong><del>text formatting</del></strong></code>.
 *   **Headings**: Heading levels convert directly, unless you choose the option to demote heading levels.
 *   **Line breaks**: If you use shift-enter to insert an explicit line break, the converter will preserve that 
 line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
