@@ -253,8 +253,7 @@ main()
 ```
 
 
-If you have any smart quotes in `"code"` or code blocks, gd2md-html removes them during the conversion:
-
+If you have any smart quotes in `"code"` or code blocks, gd2md-html changes them to straight quotes during the conversion to avoid cut-and-paste errors:
 
 ```
 func main() {
