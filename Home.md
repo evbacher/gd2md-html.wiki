@@ -15,7 +15,7 @@ Conversion notes:
 
 <h2>Docs to Markdown (GD2md-html) quick start: </h2>
 
-1.  [Install GD2md-html](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf) from the Chrome web store or from the [G Suite Marketplace](https://gsuite.google.com/marketplace/app/docs_to_markdown/700168918607).
+1.  [Install Docs to Markdown](https://gsuite.google.com/marketplace/app/docs_to_markdown/700168918607) from the G Suite Marketplace. Or: [Install Docs to Markdown](https://chrome.google.com/webstore/detail/gd2md-html/igffnbdfnodiaphfmfaiiaegmoljbghf) from the Chrome web store (which is soon to be deprecated).
 1.  From the Google Docs Add-ons menu in a Google Doc, select **GD2md-html > Convert**.
 1.  Use the **Markdown** or **HTML** buttons in the sidebar window to convert your document to either Markdown or HTML.
 1.  Copy the entire text from the text area in the sidebar to the clipboard and paste it into either a Markdown or HTML file.
