@@ -28,11 +28,11 @@ alt="image alt text"/>
 You can do the same thing in Markdown:
 
 ```
-![drawing](https://docs.google.com/drawings/d/12345/export/png)
+![drawing alt text](https://docs.google.com/drawings/d/12345/export/png)
 ```
 Here's a test drawing (which just contains a photograph), shared publicly and included by reference:
 
-![drawing](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
+![drawing alt text](https://docs.google.com/drawings/d/1XhkAenK2rqeoBSJlQb0kLogNqqFRDPg9vCd72d9VmBc/export/png)
 
 ## Using an image as a link to the drawing
 
@@ -40,15 +40,12 @@ You can also use the drawing markup as the link title to make the image itself a
 For example, in Markdown:
 
 ```
-[![image alt
-text](https://docs.google.com/drawings/d/12345/export/png)](https://docs.google.com/drawings/d/12345/edit 
-"Click to view/edit diagram")
+[![drawing alt text](https://docs.google.com/drawings/d/12345/export/png]
+(https://docs.google.com/drawings/d/12345/edit "Click to view/edit diagram")
 ```
 Here's a rendered example (a drawing that contains both a photograph and some drawing elements). Hover over the image to view the title and click to view the drawing:
 
-[![Image +
-drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit 
-"Click to view/edit diagram")
+[![Image + drawing](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/export/png)](https://docs.google.com/drawings/d/1mUK8f8Hhlp_o06GPL_QxpPUL5s_vxv942a5NOn3aqE0/edit "Click to view/edit diagram")
 
 ## HTML markup for image link
 
