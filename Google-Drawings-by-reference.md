@@ -37,7 +37,25 @@ Here's a test drawing (which just contains a photograph), shared publicly and in
 ## Using an image as a link to the drawing
 
 You can also use the drawing markup as the link title to make the image itself a link to the drawing.
-For example, in Markdown:
+For example, in Markdown, a hyperlink is:
+
+```
+[link-text](https://link-target-url "tooltip-text")
+```
+
+and an image is:
+
+```
+![alt text](https://drawing-url)
+```
+
+If we replace the link-text in the hyperlink markup with the image markup, the drawing itself will be a hyperlink to the target URL.
+
+```
+[![alt text](https://drawing-url)](https://link-target-url "tooltip-text")
+```
+
+This is a simplified example, using a drawing as the link text and a link to edit the drawing as the target:
 
 ```
 [![drawing alt text](https://docs.google.com/drawings/d/12345/export/png]
