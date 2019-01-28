@@ -8,7 +8,7 @@ Using this Markdown file:
 3. Check the rendered output (headings, lists, code blocks, tables) for proper
    formatting and use a linkchecker before you publish this page.
 
-Conversion notes: zzz
+Conversion notes:
 
 * gd2md-html version 1.0β9
 * Thu Nov 09 2017 21:06:43 GMT-0800 (PST)
