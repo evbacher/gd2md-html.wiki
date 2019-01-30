@@ -269,8 +269,7 @@ Go to [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbache
 
 <h2 id="acknowledgements">Acknowledgements</h2>
 
-
-This add-on was inspired by the work of Renato Mangini at [https://github.com/mangini/gdocs2md](https://github.com/mangini/gdocs2md), who created gdocs2md before Drive add-ons existed!
+Thanks to Renato Mangini for inspiration: he created an earlier conversion script at https://github.com/mangini/gdocs2md before Drive add-ons even existed!
 
 <h2 id="see-also">See also</h2>
 
