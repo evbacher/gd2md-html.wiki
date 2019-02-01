@@ -21,8 +21,10 @@ Conversion notes:
 
 [the add-on formerly known as GD2md-html]
 
-([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
+
+*   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
+*   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
 **Contents:**
 * [Installing GD2md-html](#installing-docs-to-markdown)
