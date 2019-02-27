@@ -27,8 +27,8 @@ Conversion notes:
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
 **Contents:**
-* [Installing GD2md-html](#installing-docs-to-markdown)
-* [Using GD2md-html](#using-docs-to-markdown)
+* [Installing Docs to Markdown](#installing-docs-to-markdown)
+* [Using Docs to Markdown](#using-docs-to-markdown)
 * [Features](#features)
 * [Sample conversion](#sample-conversion)
 * [Troubleshooting](#troubleshooting)
@@ -36,7 +36,7 @@ Conversion notes:
 * [Bugs](#bugs)
 * [Acknowledgements](#acknowledgements)
 * [See also](#see-also)
-* [Articles and other good stuff about GD2md-html](#articles-about-docs-to-markdown)
+* [Articles and other good stuff about Docs to Markdown](#articles-about-docs-to-markdown)
 
 ---
 
