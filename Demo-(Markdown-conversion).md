@@ -1,4 +1,4 @@
-<!----- Conversion time: 5.43 seconds.
+<!----- Conversion time: 2.845 seconds.
 
 
 Using this Markdown file:
@@ -10,8 +10,8 @@ Using this Markdown file:
 
 Conversion notes:
 
-* gd2md-html version 1.0β9
-* Thu Nov 09 2017 21:06:43 GMT-0800 (PST)
+* Docs to Markdown version 1.0β16
+* Thu Feb 28 2019 20:26:15 GMT-0800 (PST)
 * Source doc: https://docs.google.com/open?id=1KdK7bIKoOnUeuWAbloDYkLpBttaH22u-wQ9z85Ec0lo
 
 WARNING:
@@ -83,21 +83,32 @@ gd2md-html supports numbered lists, ordered lists, and definition lists.
 <h3 id="numbered-lists">Numbered lists</h3>
 
 
+Note: HTML conversion has a bug with nested lists:
+
 Here is a numbered list:
 
 
 
-1.  Item one.
-1.  Item two.
+1. Outer list: Item one.
+2. Outer list: Item two.
+    1. Nested list: Item one.
+    2. Nested list: Item two.
+        1. Doubly-nested: Item one.
+3. Outer list: Item three.
+4. Outer list: Item four.
 
 <h3 id="ordered-lists">Ordered lists</h3>
 
+
+Note: HTML conversion has a bug with nested lists:
 
 And here is a bullet list:
 
 
 
 *   A list item without any punctuation
+    *   A nested list item.
+        *   A doubly-nested list item.
 *   A list item with an embedded command: `ps aux | grep conky | grep -v grep | awk '{print $2}' | xargs kill`
 *   Some mixed-font code: <code>ls -l <strong><em>filename</em></strong></code>. Followed by some normal text.
 
@@ -165,8 +176,7 @@ Note: Works for Markdown, still a known issue for HTML.
     *   Reducing the nesting level.
 *   First-level list item.
 
-<h3>A regular paragraph.</h3>
-
+A regular paragraph.
 
 <h3 id="definition-lists">Definition lists</h3>
 
@@ -253,7 +263,8 @@ main()
 ```
 
 
-If you have any smart quotes in `"code"` or code blocks, gd2md-html changes them to straight quotes during the conversion to avoid cut-and-paste errors:
+If you have any smart quotes in `"code"` or code blocks, gd2md-html removes them during the conversion:
+
 
 ```
 func main() {
@@ -311,10 +322,12 @@ A table:
   <tr>
    <td>More text.
    </td>
-   <td>A list:<ul>
+   <td>A list:
+<ul>
 
-<li><a href="https://en.wikipedia.org/wiki/Mozzarella">mozzarella cheese</a></li></ul>
-
+<li><a href="https://en.wikipedia.org/wiki/Mozzarella">mozzarella cheese</a>
+</li>
+</ul>
    </td>
   </tr>
 </table>
@@ -473,8 +486,8 @@ Another paragraph with **some bold text**.
 
 
 
-1.  A numbered list following a terminal subscript.
-1.  Another list item.
+1. A numbered list following a terminal subscript.
+2. Another list item.
 
 <h2 id="bugs">Bugs</h2>
 
@@ -489,3 +502,6 @@ Another paragraph with **some bold text**.
 
 [^1]:
      gd2md-html supports footnotes!
+
+
+<!-- Docs to Markdown version 1.0β16 -->
