@@ -1,4 +1,4 @@
-<!----- Conversion time: 2.845 seconds.
+<!----- Conversion time: 2.166 seconds.
 
 
 Using this Markdown file:
@@ -11,7 +11,7 @@ Using this Markdown file:
 Conversion notes:
 
 * Docs to Markdown version 1.0β16
-* Thu Feb 28 2019 20:26:15 GMT-0800 (PST)
+* Thu Feb 28 2019 20:30:18 GMT-0800 (PST)
 * Source doc: https://docs.google.com/open?id=1KdK7bIKoOnUeuWAbloDYkLpBttaH22u-wQ9z85Ec0lo
 
 WARNING:
@@ -83,7 +83,7 @@ gd2md-html supports numbered lists, ordered lists, and definition lists.
 <h3 id="numbered-lists">Numbered lists</h3>
 
 
-Note: HTML conversion has a bug with nested lists:
+Note: simple nested lists now work in both Markdown and HTML:
 
 Here is a numbered list:
 
@@ -100,7 +100,7 @@ Here is a numbered list:
 <h3 id="ordered-lists">Ordered lists</h3>
 
 
-Note: HTML conversion has a bug with nested lists:
+Note: simple nested lists now work in both Markdown and HTML:
 
 And here is a bullet list:
 
