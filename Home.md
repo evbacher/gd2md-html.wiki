@@ -127,6 +127,7 @@ Support for both Markdown and HTML conversion, unless noted.
 *   <strong>Line breaks</strong>: If you use shift-enter to insert an explicit line break, the converter will preserve that line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
 *   <strong>Intra-document links</strong>: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC.
 *   <strong>Mixed inline code</strong>: Docs to Markdown may fall back to HTML to handle mixed code spans in normal text properly.
+*   **Smart quotes**: Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
 *   <strong>Definition lists</strong>: Docs to Markdown supports simple definition lists.
 
 
