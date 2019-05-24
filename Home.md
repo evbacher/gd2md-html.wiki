@@ -23,6 +23,8 @@ Conversion notes:
 
 **NEW** (8 April, 2019): Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
 
+**A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you.
+
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
