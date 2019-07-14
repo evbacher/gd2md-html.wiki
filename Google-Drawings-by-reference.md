@@ -11,8 +11,8 @@
 You can embed a Google drawing in a web page by referencing it as an image.
 
 > **NOTE**:
-> Set the sharing permissions on the drawing to allow readers to view the drawing; otherwise, your readers will
-> just see a broken image.
+> Set the sharing permissions on the drawing to allow anyone with the link to view the drawing; 
+> otherwise, your readers will just see a broken image.
 
 ## Creating image markup for drawings
 
