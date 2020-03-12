@@ -21,7 +21,7 @@ Conversion notes:
 
 [the add-on formerly known as GD2md-html]
 
-**NEW** (8 April, 2019): Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
+**NEW** (7 March, 2020): By default, angle brackets (&lt;) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select the `Render HTML tags` option to preserve them. See [Options](#options) for details.
 
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you.
 
@@ -31,6 +31,7 @@ Conversion notes:
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
 * [Using Docs to Markdown](#using-docs-to-markdown)
+* [Options](#options)
 * [Features](#features)
 * [Sample conversion](#sample-conversion)
 * [Troubleshooting](#troubleshooting)
