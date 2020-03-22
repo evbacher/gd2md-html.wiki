@@ -12,18 +12,17 @@ Conversion notes:
 
 * Docs to Markdown version 1.0β14
 * Mon Jan 28 2019 20:41:28 GMT-0800 (PST)
-* Source doc: https://docs.google.com/open?id=1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ
 * This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server.
 ----->
 
 <h2>Docs to Markdown (GD2md-html): convert a Google Doc to Markdown or HTML</h2>
 
-
-[the add-on formerly known as GD2md-html]
-
-**NEW** (7 March, 2020): By default, angle brackets (&lt;) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select the `Render HTML tags` option to preserve them. See [Options](#options) for details.
-
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you.
+
+**NEW** (21 March, 2020): If you accidentally include whitespace within font format runs (bold, italic), Docs to Markdown should handle it correctly now in Markdown and HTML conversions.
+
+**NEW** (7 March, 2020): By default, angle brackets (&lt;) will be replaced by the &lt; entity. If you really want to embed HTML tags in your Markdown, select the Render HTML tags option to preserve them. See [Options](https://github.com/evbacher/gd2md-html/wiki#options) for details.
+
 
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
