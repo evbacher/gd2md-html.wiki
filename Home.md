@@ -17,7 +17,7 @@ Conversion notes:
 
 <h2>Docs to Markdown (GD2md-html): convert a Google Doc to Markdown or HTML</h2>
 
-**A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you.
+**A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Thanks!
 
 **NEW** (21 March, 2020): If you accidentally include whitespace within font format runs (bold, italic), Docs to Markdown should handle it correctly now in Markdown and HTML conversions.
 
