@@ -19,8 +19,6 @@ Conversion notes:
 
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Thanks!
 
-**NEW** (21 March, 2020): If you accidentally include whitespace within font format runs (bold, italic), Docs to Markdown should handle it correctly now in Markdown and HTML conversions.
-
 **NEW** (7 March, 2020): By default, angle brackets (&lt;) will be replaced by the &lt; entity. If you really want to embed HTML tags in your Markdown, select the Render HTML tags option to preserve them. See [Options](https://github.com/evbacher/gd2md-html/wiki#options) for details.
 
 
