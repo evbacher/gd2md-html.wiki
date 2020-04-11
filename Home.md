@@ -109,7 +109,7 @@ Docs to Markdown creates placeholder markup for images. You will need to move im
 <h3 id="drawings">Drawings</h3>
 
 
-The converter cannot handle inline Google Drawings, since Google Drawings does not (yet) have an API to get drawing data. However, you can copy embedded drawings to standalone Google Drawings and refer to them by reference in your Markdown or HTML documents (see [Google Drawings by reference](https://github.com/evbacher/gd2md-html/wiki/Google-Drawings-by-reference) for details).
+The converter cannot handle inline Google Drawings, since Google Drawings does not (yet) have an API to get drawing data. However, you can copy embedded drawings to standalone Google Drawings and refer to them by reference in your Markdown or HTML documents (see [Google Drawings by reference](https://github.com/evbacher/gd2md-html/wiki/Embedding-Google-drawings-by-reference) for details).
 
 <h2 id="features">Features</h2>
 
