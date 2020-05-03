@@ -19,11 +19,14 @@ Conversion notes:
 
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Thanks!
 
-**NEW** (7 March, 2020): By default, angle brackets (&lt;) will be replaced by the &lt; entity. If you really want to embed HTML tags in your Markdown, select the Render HTML tags option to preserve them. See [Options](https://github.com/evbacher/gd2md-html/wiki#options) for details.
-
-
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
+
+**NEW** (2 May, 2020): 
+
+*   The converted output will be copied to the clipboard: you do not need to select and copy the converted output anymore!
+*   There is a new option (Suppress top comment) that removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
+
 
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
