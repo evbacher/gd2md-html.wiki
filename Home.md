@@ -22,11 +22,10 @@ Conversion notes:
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/))
 
-**NEW** (2 May, 2020): 
 
-*   The converted output will be copied to the clipboard: you do not need to select and copy the converted output anymore!
-*   There is a new option (Suppress top comment) that removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
+**NEW** (30 May, 2020): 
 
+*   Image paths are now in the form images/image1.png, images/image2.jpg, etc.
 
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
@@ -96,6 +95,7 @@ You can use the Docs to Markdown add-on with any Doc for which you have edit per
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
 *   **Render HTML tags**: By default, angle brackets (`<`) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select this option to preserve them. Or, if you just want to use an occasional HTML tag, you can escape the opening angle bracket like this: `\<tag>text\</tag>`.
+*   **Suppress top comment**: Removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
 
 <h3 id="using-docs-to-markdown-output">Using Docs to Markdown output</h3>
 
@@ -107,7 +107,7 @@ If there are any errors or warnings during the conversion, they will appear in t
 <h3 id="images">Images</h3>
 
 
-Docs to Markdown creates placeholder markup for images. You will need to move images to your server and change the path in the image tags to match the image location.
+Docs to Markdown creates placeholder markup for images. You will need to move images to your server and change the path in the image tags to match the image location. Docs to Markdown now creates image paths in the form images/image1.png, images/image2.jpg, etc. that are consistent with the images in the zip file from Download > Web Page in Google Docs. However, the order of images in the zip file is not always the same as the order in your Doc -- please check all your images!
 
 <h3 id="drawings">Drawings</h3>
 
