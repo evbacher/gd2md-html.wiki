@@ -17,8 +17,6 @@ Conversion notes:
 
 <h2 id="top">Docs to Markdown (GD2md-html): convert a Google Doc to Markdown or HTML</h2>
 
-**NOTE**(11 July, 2020): My apologies for the bug earlier today. If you encountered the error message `TypeError: Cannot find function getNestingLevel in object Paragraph.` or similar, that should be fixed now if you reload the doc and run the add-on.
-
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Thanks!
 
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
