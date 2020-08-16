@@ -194,8 +194,20 @@ Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-
 
 If you find trouble that's not noted here, please file a bug at [Docs to Markdown bugs](https://github.com/evbacher/gd2md-html/issues).
 
-<h3 id="conversion-error">Conversion error</h3>
+<h3>drive.google.com refused to connect</h3>
 
+
+This is a general problem for add-ons that encounter multiple Google accounts.
+
+If you open the add-on and see this message:
+
+
+[![drive.google.com refused to connect error](https://docs.google.com/drawings/d/1KPuHxjGkGUfA673iVyfiR1SGAlcKS7JuEco_On-dvjc/export/png)](https://docs.google.com/drawings/d/1KPuHxjGkGUfA673iVyfiR1SGAlcKS7JuEco_On-dvjc/edit "view/edit drawing")
+
+you may be logged into more than one Google account from the same browser. Try opening a private (or incognito) window and logging into only one Google account. See [https://github.com/evbacher/gd2md-html/issues/76](https://github.com/evbacher/gd2md-html/issues/76) for more discussion.
+
+
+<h3 id="conversion-error">Conversion error</h3>
 
 If a conversion fails completely, file a bug against the converter at [Docs to Markdown bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
 
