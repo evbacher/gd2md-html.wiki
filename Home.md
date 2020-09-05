@@ -65,7 +65,7 @@ Use Google Docs styles for headings (Heading 1, Heading 2, etc.) so that Docs to
 
 **Note**: Not all Markdown renderers support all Markdown features. For example github Markdown does not support a table of contents (`[TOC]`), footnotes, or definition lists. Also, some Markdown environments strip heading IDs and replace them with their own generated IDs. You'll have to do some manual adjustments, depending on your target environment.
 
-If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make Docs to Markdown better.
+If you find any bugs, please file them at [https://github.com/evbacher/gd2md-html/issues](https://github.com/evbacher/gd2md-html/issues). Thanks for helping to make Docs to Markdown better!
 
 Join the [GD2md-html group](https://groups.google.com/forum/#!forum/gd2md-html) group for announcements, questions, and discussion about Docs to Markdown (formerly GD2md-html). Low traffic.
 
