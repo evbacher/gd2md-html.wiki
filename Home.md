@@ -316,7 +316,7 @@ See these links for more information about Markdown syntax and standards, and ab
 
 
 
-
+*   [35  Best Google Docs Add-Ons: The Ultimate Guide (2020 Update)](https://wordable.io/best-google-docs-add-ons/#html)
 *   Tom Johnson: I'd Rather be Writing: [Convert Google Docs content to Markdown or HTML using the gd2md-html add-on](http://idratherbewriting.com/2017/09/22/convert-google-docs-to-markdown/)
 *   [Useful tools for (Kubernetes) contributors](https://discuss.kubernetes.io/t/useful-tools-for-contributors/1403): "The best part is it also lets you select part of a document to convert to Markdown."
 *   [How to convert a Google Doc to Markdown or HTML](http://iainbroome.com/how-to-convert-a-google-doc-to-markdown-or-html/): Iain Broome is a writer, editor, and content producer who uses Docs to Markdown to take advantage of the collaboration features of Google Docs before converting to HTML for publication.
