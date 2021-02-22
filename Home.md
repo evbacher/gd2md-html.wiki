@@ -267,8 +267,7 @@ undefined internal link to this URL"#heading=h.64x194v1qq35".link text: link to 
 
 First, check to see that you generated a table of contents (TOC) in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.) Also, Google Docs supports two different styles of TOCs now. Make sure you generate the TOC that has the blue links:
 
-[![image of Google Docs insert TOC command menu](https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/export/png)]
-(https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/edit "Click to view/edit diagram")
+[![image of Google Docs insert TOC command menu](https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/export/png)](https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/edit "Click to view/edit diagram")
 
 If you generated a TOC and you are still getting internal link errors, the heading link in the original TOC may be stale. Try regenerating the TOC in your Google Doc, then convert the document again.
 
