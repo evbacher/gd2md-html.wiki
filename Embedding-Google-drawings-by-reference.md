@@ -58,7 +58,7 @@ If we replace the link-text in the hyperlink markup with the image markup, the d
 This is a simplified example, using a drawing as the link text and a link to edit the drawing as the target:
 
 ```
-[![drawing alt text](https://docs.google.com/drawings/d/12345/export/png]
+[![drawing alt text](https://docs.google.com/drawings/d/12345/export/png)]
 (https://docs.google.com/drawings/d/12345/edit "Click to view/edit diagram")
 ```
 Here's a rendered example (a drawing that contains both a photograph and some drawing elements). Hover over the image to view the title and click to view the drawing:
