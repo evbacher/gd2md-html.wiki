@@ -131,7 +131,7 @@ Support for both Markdown and HTML conversion, unless noted.
 *   **Text formatting**: _italic_, **bold**, ~~strikethrough~~, `inline code`, and <code><em>combinations</em> of <strong><del>text formatting</del></strong></code>.
 *   <strong>Headings</strong>: Heading levels convert directly, unless you choose the option to demote heading levels.
 *   <strong>Line breaks</strong>: If you use shift-enter to insert an explicit line break, the converter will preserve that line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
-*   <strong>Intra-document links</strong>: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC.
+*   **Intra-document links**: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC (**Note**: generate the TOC with blue links).
 *   <strong>Mixed inline code</strong>: Docs to Markdown may fall back to HTML to handle mixed code spans in normal text properly.
 *   **Smart quotes**: Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
 *   <strong>Definition lists</strong>: Docs to Markdown supports simple definition lists.
@@ -265,7 +265,10 @@ undefined internal link to this URL"#heading=h.64x194v1qq35".link text: link to 
 
 **Solution**
 
-First, check to see that you generated a table of contents (TOC) in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.)
+First, check to see that you generated a table of contents (TOC) in your document. The conversion engine uses the TOC to create internal links. (Also, the TOC should come before any link references.) Also, Google Docs supports two different styles of TOCs now. Make sure you generate the TOC that has the blue links:
+
+[![drawing alt text](https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/export/png)]
+(https://docs.google.com/drawings/d/1UarAUBqARMvDyKjwBIU6VY4kJQqC6msqVQd4ne791e4/edit "Click to view/edit diagram")
 
 If you generated a TOC and you are still getting internal link errors, the heading link in the original TOC may be stale. Try regenerating the TOC in your Google Doc, then convert the document again.
 
