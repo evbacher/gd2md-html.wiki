@@ -307,14 +307,11 @@ See these links for more information about Markdown syntax and standards, and ab
 
 *   StackEdit: [https://stackedit.io/editor](https://stackedit.io/editor)
 
-<h3 id="markdown-syntax-standards-information">Markdown syntax, standards information</h3>
-
-
-
+<h3 id="markdown-syntax-standards-information">Markdown syntax, information</h3>
 
 *   Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
 *   CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
-
+*   Markdown Guide at [https://www.markdownguide.org/](https://www.markdownguide.org/)
 <h2 id="articles-about-docs-to-markdown">Articles about Docs to Markdown (GD2md-html)</h2>
 
 
