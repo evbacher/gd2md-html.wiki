@@ -305,7 +305,7 @@ See these links for more information about Markdown syntax and standards, and ab
 
 
 
-*   StackEdit: [https://stackedit.io/editor](https://stackedit.io/editor)
+*   StackEdit: [https://stackedit.io](https://stackedit.io)
 
 <h3 id="markdown-syntax-standards-information">Markdown syntax, information</h3>
 
