@@ -122,9 +122,7 @@ The converter cannot handle inline Google Drawings, since Google Drawings does n
 
 <h3 id="text-element-conversion-features">Text element conversion features</h3>
 
-
-Support for both Markdown and HTML conversion, unless noted.
-
+Support for both Markdown and HTML conversion, unless noted. Note that, in general, Docs to Markdown does only basic text formatting (for more on this, see the [Development Guide](https://github.com/evbacher/gd2md-html/blob/master/dev.md#the-spirit-of-docs-to-markdown))
 
 
 *   **Basic elements**: Paragraphs, lists, inline code, links.
