@@ -26,7 +26,8 @@ Conversion notes:
 
 **NEW** (30 May, 2020): 
 
-*   Image paths are now in the form images/image1.png, images/image2.jpg, etc.
+* Image paths are now in the form images/image1.png, images/image2.jpg, etc. to be consistent with the path in the
+  zip file created from Download > Web Page. See [Images](#images) for details.
 
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
