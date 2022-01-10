@@ -24,10 +24,8 @@ Conversion notes:
 *   Source code: https://github.com/evbacher/gd2md-html
 
 
-**NEW** (30 May, 2020): 
-
-* Image paths are now in the form images/image1.png, images/image2.jpg, etc. to be consistent with the path in the
-  zip file created from Download > Web Page. See [Images](#images) for details.
+**NEW** (10 Jan. 2022): 
+* You can now enable reckless mode, which turns off alerts in the conversion output. See [Options](#options) for details.
 
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
@@ -86,20 +84,22 @@ You can use the Docs to Markdown add-on with any Doc for which you have edit per
 
 1.  From the Google Docs **Add-ons** menu, select **Docs to Markdown > Convert**. The sidebar window opens:
 
-    [![GD2md-html sidebar](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/export/png)](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/edit "Click to view/edit diagram")
+[![GD2md-html sidebar](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/export/png)](https://docs.google.com/drawings/d/1B0J5YwRSZlPUmzq-2TX-bxW7duea0Ko3FnV-lwtMeuM/edit "Click to view/edit diagram")
 
 1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, Docs to Markdown will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
 
 <h3 id="options">Options</h3>
 
+There are a number of options that you can select before you do a conversion:
 
-
+[![GD2md-html sidebar](https://docs.google.com/drawings/d/1YAL_eUgMAQQ1aFeV5RVwvxgcFgeD3C6TC6-8DHzkRkw/export/png)](https://docs.google.com/drawings/d/1YAL_eUgMAQQ1aFeV5RVwvxgcFgeD3C6TC6-8DHzkRkw/edit "Click to view/edit diagram")
 
 *   **Demote headings (H1 → H2, etc.)**: If you have used multiple Heading 1 headings in your Doc, choose this option to demote all heading levels to conform with the following standard: single H1 as title, H2 as top-level heading in the text body. You may need to add an H1 to function as the title after conversion.
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
 *   **Render HTML tags**: By default, angle brackets (`<`) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select this option to preserve them. Or, if you just want to use an occasional HTML tag, you can escape the opening angle bracket like this: `\<tag>text\</tag>`.
 *   **Suppress top comment**: Removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
+* **Use reckless mode (no alerts)**: Removes any alert messages embedded in the conversion output. If you enable reckless mode, Docs to Markdown will print a summary comment at the top of the output to let you know if there are any warnings or errors.
 
 <h3 id="using-docs-to-markdown-output">Using Docs to Markdown output</h3>
 
