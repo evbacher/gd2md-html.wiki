@@ -125,24 +125,12 @@ The converter cannot handle inline Google Drawings, since Google Drawings does n
 
 Support for both Markdown and HTML conversion, unless noted. Note that, in general, Docs to Markdown does only basic text formatting (for more on this, see the [Development Guide](https://github.com/evbacher/gd2md-html/blob/master/dev.md#the-spirit-of-docs-to-markdown))
 
-
 *   **Basic elements**: Paragraphs, lists, inline code, links.
 *   **Text formatting**: _italic_, **bold**, ~~strikethrough~~, `inline code`, and <code><em>combinations</em> of <strong><del>text formatting</del></strong></code>.
 *   <strong>Headings</strong>: Heading levels convert directly, unless you choose the option to demote heading levels.
 *   <strong>Line breaks</strong>: If you use shift-enter to insert an explicit line break, the converter will preserve that line break, inserting a <code>\\</code> at the end of the line for Markdown, or <code>&lt;br></code> for HTML.
 *   **Intra-document links**: If you linked to headings in your Doc, those links will convert properly as long as you generated a TOC (**Note**: generate the TOC with blue links).
 *   <strong>Mixed inline code</strong>: Docs to Markdown may fall back to HTML to handle mixed code spans in normal text properly.
-*   **Smart quotes**: Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
-*   <strong>Definition lists</strong>: Docs to Markdown supports simple definition lists.
-
-
-     ```
-     Definition list syntax (in a Google Doc):
-
-     ?Term starts with a question mark.
-     :Definition here (starts with a leading colon).
-     ```
-
 *   **Code blocks**: Constant-width-font paragraphs (Courier New,  Consolas, Inconsolata, Roboto Mono, and Source Code Pro) and single-cell tables convert to fenced code blocks (Markdown) or &lt;pre> blocks (HTML).
 *   **Code block language specification**: You can optionally specify the language for a code block by specifying `lang: langspec` as the first line. For example this code block (in your Google Doc):
 
@@ -170,7 +158,16 @@ Support for both Markdown and HTML conversion, unless noted. Note that, in gener
 
     This applies to both constant-width-font paragraphs and single-cell tables.
 
+*   **Smart quotes**: Smart quotes in code and code blocks will convert to straight quotes. Smart quotes in other text will be preserved.
+*   <strong>Definition lists</strong>: Docs to Markdown supports simple definition lists.
 
+
+     ```
+     Definition list syntax (in a Google Doc):
+
+     ?Term starts with a question mark.
+     :Definition here (starts with a leading colon).
+     ```
 
 *   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML. Full support for merged rows and columns.
 *   **Images**: Docs to Markdown creates image links. You will need to save images to your web server and adjust the image paths.
