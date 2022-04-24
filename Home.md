@@ -143,7 +143,7 @@ Support for both Markdown and HTML conversion, unless noted. Note that, in gener
      :Definition here (starts with a leading colon).
      ```
 
-*   **Code blocks**: Constant-width-font paragraphs and single-cell tables convert to fenced code blocks (Markdown) or `<pre>` blocks (HTML).
+*   **Code blocks**: Constant-width-font paragraphs (Courier New,  Consolas, Inconsolata, Roboto Mono, and Source Code Pro) and single-cell tables convert to fenced code blocks (Markdown) or <pre> blocks (HTML).
 *   **Code block language specification**: You can optionally specify the language for a code block by specifying `lang: langspec` as the first line. For example this code block (in your Google Doc):
 
 
