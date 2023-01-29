@@ -104,7 +104,8 @@ There are a number of options that you can select before you do a conversion:
 <h3 id="using-docs-to-markdown-output">Using Docs to Markdown output</h3>
 
 
-To use the output, copy the entire text to the clipboard and paste it into either a Markdown or HTML file.
+Docs to Markdown automatically copies the converted text to the clipboard.
+You can paste the contents of the clipboard into either a Markdown or an HTML file.
 
 If there are any errors or warnings during the conversion, they will appear in the conversion notes comment at the top of the text output.
 
