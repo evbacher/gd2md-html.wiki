@@ -171,6 +171,7 @@ Support for both Markdown and HTML conversion, unless noted. Note that, in gener
      ```
 
 *   **Tables**: Tables currently convert to HTML tables for both Markdown and HTML. Full support for merged rows and columns.
+Note that single-cell tables convert to code blocks.
 *   **Images**: Docs to Markdown creates image links. You will need to save images to your web server and adjust the image paths.
 *   **Footnotes**: Footnotes convert to standard Markdown footnotes, and corresponding markup in HTML.
 *   **Right-to-left languages**: Embedded RTL text or RTL paragraphs display properly in the converted output.
