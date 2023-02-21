@@ -17,9 +17,11 @@ Conversion notes:
 
 ### Displaying literal HTML
 
-Code block or `<em>inline</em>`. Or use an HTML character entity (`&lt;`) for the leading angle bracket: &lt;tag>.
+Code block or `<em>inline</em>`.
+Or use an HTML character entity (`&lt;`) for the leading angle bracket: &lt;tag>.
+Here's the code block:
 
-```
+```html
 <p>
 This is HTML.
 </p>
