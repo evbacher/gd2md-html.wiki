@@ -15,6 +15,16 @@ Conversion notes:
 * Source doc: https://docs.google.com/open?id=1ItAnfPnTANXEe9HGBjZtXibheQYYJmIsoSC_7VDrqsE
 ----->
 
+### Displaying literal HTML
+
+Code block?
+
+```
+<p>
+This is HTML.
+</p>
+```
+
 
 
 ### How does a table work?
