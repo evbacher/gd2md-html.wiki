@@ -194,13 +194,18 @@ Both this document and the [sample/demo page](https://github.com/evbacher/gd2md-
 
 If you find trouble that's not noted here, please file a bug at [Docs to Markdown bugs](https://github.com/evbacher/gd2md-html/issues).
 
-<h3>drive.google.com refused to connect</h3>
+### Installation issues
 
+These are issues that crop up before the add-on can even start executing, not issues with the add-on itself:
+
+* **Server errors** when you click the `Install` button: (for example, Bad Request: Error 400). These are errors on the server side that have nothing to do with the add-on itself. The best thing to do is to try again later.
+* **Missing menu items**: If you installed the add-on, but you see only the `Help` menu, try uninstalling the add-on, then reinstalling it. You should see both the `Convert` and `Help` menus.
+
+<h3>drive.google.com refused to connect</h3>
 
 This is a general problem for add-ons that encounter multiple Google accounts.
 
 If you open the add-on and see this message:
-
 
 [![drive.google.com refused to connect error](https://docs.google.com/drawings/d/1KPuHxjGkGUfA673iVyfiR1SGAlcKS7JuEco_On-dvjc/export/png)](https://docs.google.com/drawings/d/1KPuHxjGkGUfA673iVyfiR1SGAlcKS7JuEco_On-dvjc/edit "view/edit drawing")
 
