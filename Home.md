@@ -98,8 +98,8 @@ There are a number of options that you can select before you do a conversion:
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
 *   **Render HTML tags**: By default, angle brackets (`<`) will be replaced by the `&lt;` entity. If you really want to embed HTML tags in your Markdown, select this option to preserve them. Or, if you just want to use an occasional HTML tag, you can escape the opening angle bracket like this: `\<tag>text\</tag>`.
-*   **Suppress top comment**: Removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
-* **Use reckless mode (no alerts)**: Removes any alert messages embedded in the conversion output. If you enable reckless mode, Docs to Markdown will print a summary comment at the top of the output to let you know if there are any warnings or errors.
+* **Suppress info comments**: Removes the informational comment at the top of the output. Warnings and errors that result from the conversion will still be part of the output.
+* **Use reckless mode (no inline alerts)**: Removes any alert messages embedded in the conversion output. If you enable reckless mode, Docs to Markdown will print a summary comment at the top of the output to let you know if there are any warnings or errors.
 
 <h3 id="using-docs-to-markdown-output">Using Docs to Markdown output</h3>
 
