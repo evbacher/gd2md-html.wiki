@@ -15,6 +15,7 @@ Conversion notes:
 * Source doc: https://docs.google.com/open?id=1ItAnfPnTANXEe9HGBjZtXibheQYYJmIsoSC_7VDrqsE
 ----->
 
+
 ### Displaying literal HTML
 
 Code block or `<em>inline</em>`.
@@ -26,7 +27,9 @@ Here's the code block:
 This is HTML.
 </p>
 ```
+### Subscript and superscript
 
+Here's some <sup>superscript text</sup>. And here is some <sub>subscript text</sub>. Note that ^superscript^ doesn't work, and using the tilde to demarcate subscripts is ~strikout~ markup.
 
 
 ### How does a table work?
