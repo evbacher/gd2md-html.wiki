@@ -17,6 +17,8 @@ Conversion notes:
 
 <h2 id="top">Docs to Markdown (GD2md-html): convert a Google Doc<sup>TM</sup> to Markdown or HTML</h2>
 
+**Install:** [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607)
+
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Thanks!
 
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
