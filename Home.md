@@ -289,7 +289,7 @@ Docs to Markdown will also ask for permission to display a sidebar. It uses the 
 
 It requires no other permissions.
 
-See the official privacy policy for Docs to Markdown here: [https://sites.google.com/site/edbacher/home/gd2md-html-privacy-policy](https://sites.google.com/site/edbacher/home/gd2md-html-privacy-policy).
+See the official privacy policy for Docs to Markdown here: [https://beanroad.com/docs-to-markdown/privacy.html](https://beanroad.com/docs-to-markdown/privacy.html).
 
 <h2 id="bugs">Bugs</h2>
 
