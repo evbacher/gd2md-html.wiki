@@ -1,4 +1,13 @@
 
+#### Text-centering test
+
+Note that GitHub Wiki doesn't seem to observe any text-alignment instructions:
+
+<center><p>This paragraph uses <code>&lt;center></code> tags.</center>
+
+<p style="text-align:center">This paragraph uses <code>style="text-align:center"</code> in the paragraph tag.</p>
+<p style="text-align:right">This paragraph uses <code>style="text-align:right"</code> in the paragraph tag.</p>
+
 ### Base 64 images test
 
 (Doesn't work on github)
