@@ -92,7 +92,7 @@ You can use the Docs to Markdown add-on with any Doc for which you have edit per
 
 <h2>Partial selection</h2>
 
-By default, Docs to Markdown will convert the entire document, but you can limit the scope of the conversion by selecting part of the document. Note that for table conversion, you need to select the entire table, or Docs to Markdown will not see the containing table element. 
+By default, Docs to Markdown will convert the entire document, but you can limit the scope of the conversion by selecting part of the document. Note that for table conversion, you need to select the entire table, otherwise Docs to Markdown will not see the containing table element. 
 
 <h3 id="options">Options</h3>
 
