@@ -26,9 +26,7 @@ Conversion notes:
 *   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/)) (read permission)
 *   Source code: https://github.com/evbacher/gd2md-html
 
-
-**NEW** (10 Jan. 2022): 
-* You can now enable reckless mode, which turns off alerts in the conversion output. See [Options](#options) for details.
+**NEW**: See [New in Docs to Markdown](https://github.com/evbacher/gd2md-html/wiki/New-in-(and-news-about)-Docs-to-Markdown) for significant recent changes.
 
 **Contents:**
 * [Installing Docs to Markdown](#installing-docs-to-markdown)
