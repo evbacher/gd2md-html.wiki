@@ -90,6 +90,10 @@ You can use the Docs to Markdown add-on with any Doc for which you have edit per
 
 1.  Use the Markdown or HTML buttons in the sidebar window to convert your document to either Markdown or HTML. If you select part of the document, Docs to Markdown will convert only the selection. Otherwise it will convert the entire document. Click the Docs link for more information.
 
+<h2>Partial selection</h2>
+
+By default, Docs to Markdown will convert the entire document, but you can limit the scope of the conversion by selecting part of the document. Note that for table conversion, you need to select the entire table, or Docs to Markdown will not see the containing table element. 
+
 <h3 id="options">Options</h3>
 
 There are a number of options that you can select before you do a conversion:
