@@ -2,13 +2,13 @@
 
 Sort of release notes for significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
-## Italic/bold options, Reckless mode, News (21 Sept. 2024)
+## Italic/bold options, Reckless mode update, News link (21 Sept. 2024)
 
 * Italic/bold markup in Markup conversion now defaults to * and **, _ and __ is an option.
 * Reckless mode now suppresses both info comments and inline alerts.
 * Added a link in the sidebar to News (this file).
 
-## Questions (31 Aug. 2024)
+## Questions link (31 Aug. 2024)
 
 * Added a [Questions](https://groups.google.com/g/gd2md-html) link in the sidebar that goes to the Docs to Markdown community (a Google groups mailing list for questions and discussion).
 
