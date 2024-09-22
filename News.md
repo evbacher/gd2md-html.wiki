@@ -24,3 +24,5 @@ You can now enable reckless mode, which turns off alerts in the conversion outpu
 
 Conversion output is now copied automatically to the clipboard: no need copy manually.
 If the automatic copy fails, a notice to copy and paste the output appears at the top of the conversion output in the sidebar.
+
+## 1.0β: Initial release of Beta version of gd2md-html (eventually renamed Docs to Markdown) (8 July 2017)
