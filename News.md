@@ -8,7 +8,7 @@ Notes and news of significant enhancements, bug fixes, or other insights. Most r
 * Added a link in the sidebar to News (this file).
 
 ## Questions link (31 Aug. 2024)
-* Added a [Questions](https://groups.google.com/g/gd2md-html) link in the sidebar that goes to the Docs to Markdown community (a Google groups mailing list for questions and discussion).
+* Added a Questions link in the sidebar that goes to the [Docs to Markdown community](https://groups.google.com/g/gd2md-html) (a Google groups mailing list for questions and discussion).
 
 ## Suppress info comments (20 Nov. 2023)
 You can now opt to suppress the info comment at the top of the conversion.
