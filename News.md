@@ -1,28 +1,24 @@
 # New in (and news about) Docs to Markdown
 
-Sort of release notes for significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
+Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
 ## Italic/bold options, Reckless mode update, News link (21 Sept. 2024)
-
 * Italic/bold markup in Markup conversion now defaults to * and **, _ and __ is an option.
 * Reckless mode now suppresses both info comments and inline alerts.
 * Added a link in the sidebar to News (this file).
 
 ## Questions link (31 Aug. 2024)
-
 * Added a [Questions](https://groups.google.com/g/gd2md-html) link in the sidebar that goes to the Docs to Markdown community (a Google groups mailing list for questions and discussion).
 
 ## Suppress info comments (20 Nov. 2023)
-
 You can now opt to suppress the info comment at the top of the conversion.
 
 ## Reckless mode (10 Jan. 2022)
-
 You can now enable reckless mode, which turns off alerts in the conversion output. See [Options](https://github.com/evbacher/gd2md-html/wiki#options) for details.
 
 ## Copy conversion output to clipboard automatically (19 Jun. 2020)
-
 Conversion output is now copied automatically to the clipboard: no need copy manually.
 If the automatic copy fails, a notice to copy and paste the output appears at the top of the conversion output in the sidebar.
 
-## 1.0β: Initial release of Beta version of gd2md-html (eventually renamed Docs to Markdown) (8 July 2017)
+## 1.0β
+Initial release of Beta version of gd2md-html (eventually renamed Docs to Markdown) (8 July 2017)
