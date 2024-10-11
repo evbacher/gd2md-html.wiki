@@ -5,7 +5,7 @@ Notes and news of significant enhancements, bug fixes, or other insights. Most r
 ## Google Docs tabs breaking internal links (10 Oct. 2024)
 Google rolled out tabs for Google Docs. This is breaking internal links to headings in the current Google Doc.
 Links operate, but take you to the top of the page instead of to the desired heading.
-See https://github.com/evbacher/gd2md-html/issues/172 for details. Fix coming soon (I hope).
+See https://github.com/evbacher/gd2md-html/issues/172 for details. Fix coming soon (we hope).
 
 ## Italic/bold options, Reckless mode update, News link (21 Sept. 2024)
 * Italic/bold markup in Markup conversion now defaults to * and **, _ and __ is an option.
