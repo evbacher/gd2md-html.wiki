@@ -305,21 +305,21 @@ Thanks to Renato Mangini for inspiration: he created an earlier conversion scrip
 
 <h2 id="see-also">See also</h2>
 
-
 See these links for more information about Markdown syntax and standards, and about Markdown previewers and editors.
 
-<h3 id="markdown-previewers-editors">Markdown previewers, editors</h3>
+<h2 id="markdown-previewers-editors">Markdown previewers, editors</h2>
 
+* StackEdit: [https://stackedit.io](https://stackedit.io)
+* Markdown live preview: [https://markdownlivepreview.com/](https://markdownlivepreview.com/). 
 
+<h2>Markdown syntax, information</h2>
 
+* Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
+* CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
+* Markdown Guide at [https://www.markdownguide.org/](https://www.markdownguide.org/)
+* [Markdown flavors comparison](https://gist.github.com/vimtaai/99f8c89e7d3d02a362117284684baa0f) table
+* Markdown article on Wikipedia: [https://en.wikipedia.org/wiki/Markdown](https://en.wikipedia.org/wiki/Markdown). 
 
-*   StackEdit: [https://stackedit.io](https://stackedit.io)
-
-<h3 id="markdown-syntax-standards-information">Markdown syntax, information</h3>
-
-*   Basic Markdown syntax from John Gruber, the inventor of Markdown: [https://daringfireball.net/projects/markdown/syntax](https://daringfireball.net/projects/markdown/syntax)
-*   CommonMark standard: [http://commonmark.org/](http://commonmark.org/)
-*   Markdown Guide at [https://www.markdownguide.org/](https://www.markdownguide.org/)
 <h2 id="articles-about-docs-to-markdown">Articles about Docs to Markdown (GD2md-html)</h2>
 
 *   [Best Google apps for developers in 2022](https://mailmeteor.com/best-google-apps/developers)
