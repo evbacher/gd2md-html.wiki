@@ -2,6 +2,17 @@
 
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
+
+## Google Docs tabs no longer breaking internal links (12 Oct. 2024)
+
+Short story: internal links are working again!
+
+Longer story:
+If you converted any docs in the last couple of days, internal links were broken because Google added some tab information to the heading ID that they generate in the blue-link TOC. If you have any internal links, you need to generate a blue-link TOC, because that is the only way that the Google Doc exposes the heading-ID information. Besides heading information, Google also added some tab information for the new tabbed interface they just rolled out.
+
+See https://github.com/evbacher/gd2md-html/issues/172 for details.
+
+
 ## Google Docs tabs breaking internal links (10 Oct. 2024)
 Google rolled out tabs for Google Docs. This is breaking internal links to headings in the current Google Doc.
 Links operate, but take you to the top of the page instead of to the desired heading.
