@@ -14,7 +14,7 @@ See https://github.com/evbacher/gd2md-html/issues/172 for details.
 
 
 ## Google Docs tabs breaking internal links (10 Oct. 2024)
-Google rolled out tabs for Google Docs. This is breaking internal links to headings in the current Google Doc.
+Google rolled out [tabs for Google Docs](https://workspaceupdates.googleblog.com/2024/10/tabs-in-google-docs.html) this week. This is breaking internal links to headings in the current Google Doc.
 Links operate, but take you to the top of the page instead of to the desired heading.
 See https://github.com/evbacher/gd2md-html/issues/172 for details. Fix coming soon (we hope).
 
