@@ -218,6 +218,19 @@ you may be logged into more than one Google account from the same browser. Try o
 
 This is probably related to this long-standing (since 2017) bug that Google seems reluctant to fix: [https://issuetracker.google.com/issues/69270374](https://issuetracker.google.com/issues/69270374). 
 
+
+
+## Output not copied to the clipboard
+
+Docs to Markdown writes the converted output to the clipboard automatically. However, if the conversion takes several seconds and you switch the focus to another tab, Docs to Markdown can’t write to the clipboard, because the clipboard is owned by the current tab.
+
+If Docs to Markdown cannot write to the clipboard, you’ll see this comment at the top of the output:
+
+
+```
+    <!-- Copy and paste the converted output. -->
+```
+
 <h3 id="conversion-error">Conversion error</h3>
 
 If a conversion fails completely, file a bug against the converter at [Docs to Markdown bugs](https://github.com/evbacher/gd2md-html/issues). Be sure to include the error message and a link to the document you were trying to convert.
