@@ -3,6 +3,19 @@
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
 
+## Nested lists now close properly in HTML output!
+
+This and several other changes in the latest version.
+Many thanks to GitHub user [sevenshamrocks](https://github.com/sevenshamrocks) for initiating these fixes/enhancements.
+
+Version 1.0β40 (13 Oct 2024) includes the following changes:
+
+- Center/right alignment in Google Doc now converts to center/right in HTML conversion (Markdown to come).
+  Note that GitHub-flavored Markdown does not honor alignment directives.
+- Lists now close and nest properly for HTML conversion.
+- Support added for Markdown checkbox lists.
+- Superscript/subscript handling modified to accommodate mixed font formats properly.
+
 ## Google Docs tabs no longer breaking internal links (12 Oct. 2024)
 
 Short story: internal links are working again!
