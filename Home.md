@@ -57,7 +57,7 @@ Conversion notes:
 <h2 id="details">Details</h2>
 
 
-Docs to Markdown is a free Google Docs<sup>TM</sup> add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. Docs to Markdown lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform. Docs to Markdown also lets you select and convert part of a Google Doc.
+Docs to Markdown is a Google Docs<sup>TM</sup> add-on that converts a Google Doc to a simple, readable Markdown or HTML text file. Docs to Markdown lets you use Google Docs' editing, formatting, and collaboration tools before you publish to a Markdown or HTML platform. Docs to Markdown also lets you select and convert part of a Google Doc.
 
 Docs to Markdown requires minimal permissions: it will ask for permission to access the current Doc (to convert it) and permission to create a sidebar (the user interface). It requires no other permissions.
 
@@ -99,6 +99,7 @@ There are a number of options that you can select before you do a conversion:
 
 [![GD2md-html sidebar](https://docs.google.com/drawings/d/1YAL_eUgMAQQ1aFeV5RVwvxgcFgeD3C6TC6-8DHzkRkw/export/png)](https://docs.google.com/drawings/d/1YAL_eUgMAQQ1aFeV5RVwvxgcFgeD3C6TC6-8DHzkRkw/edit "Click to view/edit diagram")
 
+*   **_/__ for italic/bold**: The default markup for italic or bold uses asterisks (* or **), but you can switch to underscores (_ and __) if you choose this option.
 *   **Demote headings (H1 → H2, etc.)**: If you have used multiple Heading 1 headings in your Doc, choose this option to demote all heading levels to conform with the following standard: single H1 as title, H2 as top-level heading in the text body. You may need to add an H1 to function as the title after conversion.
 *   **HTML headings/IDs**: Not all Markdown renderers handle Markdown-style IDs. If that is the case for your target platform, choose this option to generate HTML headings and IDs.
 *   **Wrap HTML**: By default, HTML output is not wrapped. Selecting this option will wrap HTML text (but note that some publishing platforms treat line breaks as `<br>` or `<p>` tags).
