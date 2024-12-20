@@ -3,12 +3,12 @@
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
 
-## Nested lists now close properly in HTML output!
+## Nested lists now close properly in HTML output! (13 Oct. 2024)
 
 This and several other changes in the latest version.
 Many thanks to GitHub user [sevenshamrocks](https://github.com/sevenshamrocks) for initiating these fixes/enhancements.
 
-Version 1.0β40 (13 Oct 2024) includes the following changes:
+Version 1.0β40 (13 Oct. 2024) includes the following changes:
 
 - Center/right alignment in Google Doc now converts to center/right in HTML conversion (Markdown to come).
   Note that GitHub-flavored Markdown does not honor alignment directives.
@@ -49,5 +49,10 @@ You can now enable reckless mode, which turns off alerts in the conversion outpu
 Conversion output is now copied automatically to the clipboard: no need copy manually.
 If the automatic copy fails, a notice to copy and paste the output appears at the top of the conversion output in the sidebar.
 
-## 1.0β
-Initial release of Beta version of gd2md-html (eventually renamed Docs to Markdown) (8 July 2017)
+## 1.0β (8 Jul. 2017)
+Initial release of Beta version of gd2md-html (eventually renamed Docs to Markdown) (8 July 2017).
+
+## Pre β versions (2014 - 2017)
+Initial internal release of gd2md-html as an internal tool at Google in April, 2014.
+Rewritten from scratch in 2015.
+Google-specific features removed and a basic open-source version approved and released in July, 2017.
