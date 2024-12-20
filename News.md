@@ -1,4 +1,4 @@
-# New in (and news about) Docs to Markdown
+# Docs&trade; to Markdown news archive
 
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
