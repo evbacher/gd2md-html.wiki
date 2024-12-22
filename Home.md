@@ -336,6 +336,7 @@ See these links for more information about Markdown syntax and standards, and ab
 
 <h2 id="articles-about-docs-to-markdown">Articles about Docs to Markdown (GD2md-html)</h2>
 
+*   From [Use Markdown in Google Docs for Faster Formatting (October, 2023)](https://rthidden.com/use-markdown-in-google-docs-for-faster-formatting/): Seamlessly transitioning between [Google Docs and Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607) is now possible with the “Docs to Markdown” add-on. A creation of a former [Google](https://blog.google/) technical writer, this open-source add-on stands as a premier tool to convert a Google Doc to the Markdown format.
 *   [Best Google apps for developers in 2022](https://mailmeteor.com/best-google-apps/developers)
 *   [25 Best Google Docs Add-Ons and Extensions for 2021](https://automate.io/blog/google-docs-add-ons/#22_Docs_to_Markdown)
 *   [35  Best Google Docs Add-Ons: The Ultimate Guide (2020 Update)](https://wordable.io/best-google-docs-add-ons/#html)
