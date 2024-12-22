@@ -217,9 +217,8 @@ If you open the add-on and see this message:
 
 you may be logged into more than one Google account from the same browser. Try opening a private (or incognito) window and logging into only one Google account. See [https://github.com/evbacher/gd2md-html/issues/76](https://github.com/evbacher/gd2md-html/issues/76) for more discussion.
 
-This is probably related to this long-standing (since 2017) bug that Google seems reluctant to fix: [https://issuetracker.google.com/issues/69270374](https://issuetracker.google.com/issues/69270374). 
-
-
+This is probably related to this long-standing (since 2017) bug that Google seems reluctant to fix: [https://issuetracker.google.com/issues/69270374](https://issuetracker.google.com/issues/69270374).
+As of mid-2023, Google has assigned someone to this bug and provided [a bit of documentation](https://developers.google.com/apps-script/guides/projects#fix-issues).
 
 ## Output not copied to the clipboard
 
