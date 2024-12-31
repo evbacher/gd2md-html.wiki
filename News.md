@@ -2,6 +2,20 @@
 
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
+## Soon requesting additional permissions (31 Dec. 2024)
+
+We are actively developing some new features, and want to gather some information about how folks are using Docs to Markdown to convert (particularly how many people are converting to Markdown compared to HTML).
+
+Before you get the scary request for additional permissions, we wanted to provide you with a bit of information (via the news dialog and also this page).
+
+### Additional permissions request
+
+We will soon be requesting additional permissions. To protect your data, Google (rightly) requires developers to justify add-on permissions: you will also need to acknowledge and accept their use.
+
+**Why we are adding these permissions:** To inform our development of new features, we want to gather information about how you are using Markdown or HTML conversion.
+
+### Terms of service and privacy policy
+Your use of this add-on constitutes acceptance of and agreement with the [Docs™ to Markdown terms and conditions](https://beanroad.com/docs-to-markdown/terms.html). Your use of this add-on also constitutes acceptance of and agreement with the [Docs™ Markdown privacy policy](https://beanroad.com/docs-to-markdown/privacy.html).
 
 ## Nested lists now close properly in HTML output! (13 Oct. 2024)
 
