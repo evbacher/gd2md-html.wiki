@@ -2,7 +2,7 @@
 
 Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
 
-## Soon requesting additional permissions (31 Dec. 2024)
+## Soon requesting additional permissions (12 Jan. 2024)
 
 We are actively developing some new features, and want to gather some information about how folks are using Docs to Markdown to convert (particularly how many people are converting to Markdown compared to HTML).
 
