@@ -8,6 +8,9 @@ Started today: sidebar.html (client-side HTML user interface) for Docs to Markdo
 Often loads after 3 or 4 tries. 
 See https://issuetracker.google.com/issues/390105581 for bug (also filed today) that seems to be causing many issues with web apps (including sidebars and dialogs for Workspace add-ons).
 
+**Update (15 Jan. 2024):** Looks like Google fixed https://issuetracker.google.com/issues/390105581. 
+Sidebar and dialog HTML loading reliablely now. That was fast!
+
 ## Soon requesting additional permissions (12 Jan. 2024)
 
 We are actively developing some new features, and want to gather some information about how folks are using Docs to Markdown to convert (particularly how many people are converting to Markdown compared to HTML).
