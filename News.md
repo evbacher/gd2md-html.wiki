@@ -1,10 +1,12 @@
 # Docs&trade; to Markdown news archive
 
-Notes and news of significant enhancements, bug fixes, or other insights. Most recent changes added at the top.
+Notes and news of significant enhancements, bugs, bug fixes, or other insights. Most recent changes added at the top.
 
-## Google web apps and add-ons having trouble loading HTML pages (15 Jan. 2024)
+## Google bug: Google web apps and add-ons having trouble loading HTML pages (15 Jan. 2024)
 
-Started today: sidebar.html (client-side HTML user interface) for Docs to Markdown is not always loading properly. Often loads after 3 or 4 tries. See https://issuetracker.google.com/issues/390105581 for bug (also filed today) that seems to be causing many issues with web apps (including Workspace add-ons).
+Started today: sidebar.html (client-side HTML user interface) for Docs to Markdown is not always loading properly. 
+Often loads after 3 or 4 tries. 
+See https://issuetracker.google.com/issues/390105581 for bug (also filed today) that seems to be causing many issues with web apps (including sidebars and dialogs for Workspace add-ons).
 
 ## Soon requesting additional permissions (12 Jan. 2024)
 
