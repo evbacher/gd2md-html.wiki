@@ -1,4 +1,31 @@
 
+#### LaTeX equations
+
+Inline: `$x^2 + y^2 = z^2$`: $x^2 + y^2 = z^2$
+
+Block:
+
+```
+$$E=mc^2$$
+```
+$$E=mc^2$$
+
+```
+$$F=\frac{d\(mv\)}{dt}$$
+```
+$$F=\frac{d\(mv\)}{dt}$$
+
+
+```
+$$
+\frac{d}{dx} \int_{0}^{x} f(t) \,dt = f(x)
+$$
+```
+$$
+\frac{d}{dx} \int_{0}^{x} f(t) \,dt = f(x)
+$$
+
+
 #### Text-centering test
 
 Note that GitHub Wiki doesn't seem to observe any text-alignment instructions:
