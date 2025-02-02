@@ -3,6 +3,9 @@
 
 Inline: `$x^2 + y^2 = z^2$`: $x^2 + y^2 = z^2$
 
+Inline: `\frac{d}{dx} \int_{0}^{x} f(t) \,dt = f(x)`: $\frac{d}{dx} \int_{0}^{x} f(t) \,dt = f(x)$ \
+and here's another line to see how the line spacing goes when there is math with lots of symbols inline.
+
 Block:
 
 ```
