@@ -11,17 +11,9 @@ See https://issuetracker.google.com/issues/390105581 for bug (also filed today) 
 **Update (15 Jan. 2024):** Looks like Google fixed https://issuetracker.google.com/issues/390105581. 
 Sidebar and dialog HTML loading reliablely now. That was fast!
 
-## Soon requesting additional permissions (12 Jan. 2024)
+## Terms of service update (12 Jan. 2024)
 
-We are actively developing some new features, and want to gather some information about how folks are using Docs to Markdown to convert (particularly how many people are converting to Markdown compared to HTML).
-
-Before you get the scary request for additional permissions, we wanted to provide you with a bit of information (via the news dialog and also this page).
-
-### Additional permissions request
-
-We will soon be requesting additional permissions. To protect your data, Google (rightly) requires developers to justify add-on permissions: you will also need to acknowledge and accept their use.
-
-**Why we are adding these permissions:** To inform our development of new features, we want to gather information about how you are using Markdown or HTML conversion.
+Updated terms of service (Note that nothing has really changed, but we want to separate the terms of service from the open-source license for the code).
 
 ### Terms of service and privacy policy
 Your use of this add-on constitutes acceptance of and agreement with the [Docs™ to Markdown terms and conditions](https://beanroad.com/docs-to-markdown/terms.html). Your use of this add-on also constitutes acceptance of and agreement with the [Docs™ Markdown privacy policy](https://beanroad.com/docs-to-markdown/privacy.html).
