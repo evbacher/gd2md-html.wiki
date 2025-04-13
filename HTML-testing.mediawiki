@@ -1,0 +1,27 @@
+<!-- You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
+* ERRORs: 3
+* WARNINGs: 0
+* ALERTS: 0 -->
+
+<h3 id="undefined-variables">Undefined variables</h3>
+
+
+<p>
+If you use an [UNDEFINED VAR]:undefinedVar, you will get a stern and visible warning. For example:
+</p>
+<p>
+This is a variable test (first single-line definition). My name is Baby Sniglar. This variable is [UNDEFINED VAR]:bogus. We need to alert for undefined variables. But we don’t care about unused variables. Another use of [UNDEFINED VAR]:bogus. This is .$multi: This is a multiline var value
+with two lines.
+</p>
+<h3 id="unused-variables">Unused variables</h3>
+
+
+<p>
+Unused variables do not cause an error.
+</p>
+<h3 id="referring-to-variable-instances">Referring to variable instances</h3>
+
+
+<p>
+When you want to talk about .$varname, you need to use the HTML entity for $ instead of the $ sign itself (&amp;dollar;).
+</p>
