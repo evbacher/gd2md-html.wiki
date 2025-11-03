@@ -2,6 +2,22 @@
 
 Notes and news of significant enhancements, bugs, bug fixes, or other insights. Most recent changes added at the top.
 
+## New membership model for Docs to Markdown (3 Nov. 2025)
+
+Docs to Markdown functionality is still available as a free and open-source project. 
+However, it does take time and some moeny to continue development work.
+To that end, I am changing the membership model from the current donations via Buy Me a Coffee to a subscription model via Patreon.
+
+### Buy Me a Coffee report
+
+Five years ago, I added a Buy Me a Coffee button to the Docs to Markdown sidebar. Thanks to your donations, I've been able to donate $795 to the [Equal Justice Initiative](https://eji.org/) to support their social justice activities.
+
+### Patreon membership
+
+I am switching to a membership support model for Docs to Markdown. Starting now, you can use the [Patreon button](https://patreon.com/DocsToMarkdown) in the Docs to Markdown sidebar to choose your membership level.
+
+Patreon allows me to make blog-like posts with comment ability for members, and it also provides different membership support levels. Some of you are occasional users, and some of you are corporations with many users. There are membership support levels for all of you. Thanks for your past and future support! And of course we'll continue to support worthy causes beyond Docs to Markdown development.
+
 ## Google bug: Google web apps and add-ons having trouble loading HTML pages (15 Jan. 2024)
 
 Started today: sidebar.html (client-side HTML user interface) for Docs to Markdown is not always loading properly. 
