@@ -20,10 +20,17 @@ Conversion notes:
 **Install:** [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607)
 
 
+## About Docs to Markdown
+
+Docs to Markdown (GD2md-html) converts Google Docs™ to simple, readable Markdown or HTML. 
+
+This add-on allows you to create documents using the excellent editing and collaborative features of Google Docs, then convert to Markdown or HTML to use on your web site.
+
 **A request**: If you rate this add-on, and you give it less than 4 or 5 stars, please file a bug at [Docs to Markdown issues](https://github.com/evbacher/gd2md-html/issues) so we can understand what's bugging you. Or, ask a question on the [Docs to Markdown mailing](https://groups.google.com/g/gd2md-html) list. Thanks!
 
+*   [Docs to Markdown Patreon](https://patreon.com/DocsToMarkdown): Patreon membership to support Docs to Markdown development and to comment on occasional members-only blog posts about potential enhancements or other interesting news.
 *   [Docs to Markdown/GD2md-html](https://groups.google.com/forum/#!forum/gd2md-html) mailing list for info/discussion
-*   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/)) (read permission)
+*   ([link to original Google Doc](https://docs.google.com/document/d/1-Z2oM1qMTAtbxsSLV3_mgmR5gLOC0KqszcTsn3eQ-jQ/)) (read-only permission)
 *   Source code: https://github.com/evbacher/gd2md-html
 
 **NEW**: See [News](https://github.com/evbacher/gd2md-html/wiki/News) for significant recent changes.
