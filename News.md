@@ -4,7 +4,7 @@ Notes and news of significant enhancements, bugs, bug fixes, or other insights. 
 
 ## New membership model for Docs to Markdown (3 Nov. 2025)
 
-Docs to Markdown functionality is still available as a free and open-source project. 
+Docs to Markdown basic functionality is still available as a free and open-source project. 
 However, it does take time and money to continue development work.
 To that end, I am changing the membership model from the current donations via Buy Me a Coffee to a subscription model via Patreon.
 
