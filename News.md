@@ -2,6 +2,20 @@
 
 Notes and news of significant enhancements, bugs, bug fixes, or other insights. Most recent changes added at the top.
 
+## Bug fix: Definition list output now always HTML ([bug #175](https://github.com/evbacher/gd2md-html/issues/175)) (16 Nov. 2025)
+
+Since Google Docs does not have a definition list element, I added a bit of markup that Docs to Markdown will parse:
+
+```
+? Term starts with a question mark.
+: Definition here (starts with a leading colon).
+
+? term1
+: Definition1 here.
+```
+
+Docs to Markdown has supported definition lists for years, but now we output HTML definition lists for both Markdown and HTML output, since not all Markdown parsers support definition-list syntax.
+
 ## New membership model for Docs to Markdown (3 Nov. 2025)
 
 Docs to Markdown basic functionality is still available as a free and open-source project. 
