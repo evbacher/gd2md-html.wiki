@@ -134,6 +134,10 @@ The converter cannot handle inline Google Drawings, since Google Drawings does n
 
 <h2 id="features">Features</h2>
 
+For a comprehensive overview of Docs to Markdown features, see the output of the verification doc that we use to test each new release:
+
+* [Markdown verification document](https://github.com/evbacher/gd2md-html/blob/main/markdown-verification.md)
+* [HTML verification document](https://github.com/evbacher/gd2md-html/blob/main/html-verification.md)
 
 <h3 id="text-element-conversion-features">Text element conversion features</h3>
 
