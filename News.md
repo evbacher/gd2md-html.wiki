@@ -2,6 +2,24 @@
 
 Notes and news of significant enhancements, bugs, bug fixes, or other insights. Most recent changes added at the top.
 
+<h3>Jan. 27, 2026 change: use V8 JavaScript engine.</h3>
+<p>
+At the end of January 2026, Google will stop supporting the deprecated Rhino JavaScript engine and require Apps Script add-ons to use the V8 JavaScript engine.
+This change has no functional effect on the output of converstions to Markdown or HTML.
+
+<h4>Conversion times</h4>
+<p>
+Docs to Markdown running under the V8 engine results in somewhat longer conversion times, depending on the length of the document.
+For short documents, the time difference is small, but for larger documents, the difference is significant.
+For example, at 208 pages,the Rhino engine took just over 30 seconds, while the V8 engine took more than 130 seconds.
+See <a href="https://www.patreon.com/cw/DocstoMarkdown/posts">Docs to Markdown on Patreon</a> for more details on conversion-time testing.
+
+<p style="text-align:center">
+★
+ 
+<p>
+Thanks to <a href="https://patreon.com/DocsToMarkdown">Patreon members</a> for supporting continued development of Docs to Markdown!
+
 ## Bug fix: Definition list output now always HTML ([bug #175](https://github.com/evbacher/gd2md-html/issues/175)) (16 Nov. 2025)
 
 Since Google Docs does not have a definition list element, I added a bit of markup that Docs to Markdown will parse:
