@@ -2,6 +2,14 @@
 
 Notes and news of significant enhancements, bugs, bug fixes, or other insights. Most recent changes added at the top.
 
+<h3>July 29, 2026 V8 change introduces getSelection error</h3>
+
+Since the switch to the V8 JavaScript engine (from the deprecated Rhino engine) in January, some users report an error that the `getSelection` function does not exist.
+
+See this
+[troubleshooting item](https://github.com/evbacher/gd2md-html/wiki#error-getselection-is-not-a-function)
+for more details.
+
 <h3>Jan. 27, 2026 change: use V8 JavaScript engine.</h3>
 <p>
 At the end of January 2026, Google will stop supporting the deprecated Rhino JavaScript engine and require Apps Script add-ons to use the V8 JavaScript engine.
