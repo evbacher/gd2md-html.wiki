@@ -231,6 +231,26 @@ you may be logged into more than one Google account from the same browser. Try o
 This is probably related to this long-standing (since 2017) bug that Google seems reluctant to fix: [https://issuetracker.google.com/issues/69270374](https://issuetracker.google.com/issues/69270374).
 As of mid-2023, Google has assigned someone to this bug and provided [a bit of documentation](https://developers.google.com/apps-script/guides/projects#fix-issues).
 
+## Error: getSelection is not a function
+
+Since Google required use of the V8 JavaScript engine instead of the old Rhino JavaScript engine, some users report seeing this error:
+
+```
+TypeError: gdc.getDoc(...).getSelection is not a function
+```
+
+I do not have a Google Workspace drive, but some 
+[users have reported](https://github.com/evbacher/gd2md-html/issues/190#issuecomment-4622977062) 
+that the problem may be a difference between Google Workspace drive and a personal drive.
+However, usage stats do not show a decrease in overall usage, and Google Workspace installations far outnumber personal installations of this add-on.
+
+However, other users report that the 
+[updated engine may require new permissions](https://github.com/evbacher/gd2md-html/issues/190#issuecomment-4207270035),
+and that they uninstalled the add-on, then reinstalled it (accepting the requested permissions).
+
+To see the entire conversation aroung this issue, or to add anything new, see
+[getSelection is not a function error #190](https://github.com/evbacher/gd2md-html/issues/190).
+
 ## Output not copied to the clipboard
 
 Docs to Markdown writes the converted output to the clipboard automatically. However, if the conversion takes several seconds and you switch the focus to another tab, Docs to Markdown can’t write to the clipboard, because the clipboard is owned by the current tab.
